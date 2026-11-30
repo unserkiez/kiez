@@ -1,0 +1,55 @@
+# Every 15 minutes: read new comments (Instagram, Facebook, YouTube), build their houses, publish the website.
+name: Live-Häuser
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["site/**", "data/kiez_state.json"]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: live
+  cancel-in-progress: false
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Keys from secrets (never committed)
+        env:
+          META_PAGES_JSON: ${{ secrets.META_PAGES_JSON }}
+          YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
+        run: |
+          mkdir -p config
+          printf '%s' "$META_PAGES_JSON" > config/meta_pages.json
+          printf '%s' "$YOUTUBE_KEY" > config/youtube_key.txt
+      - name: New houses
+        id: up
+        run: |
+          python tools/live_update.py 3 | tee run.log
+          if grep -q '^changed:' run.log; then echo "changed=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Save the village
+        if: steps.up.outputs.changed == '1'
+        run: |
+          git config user.name "kiez-bot"
+          git config user.email "kiez-bot@users.noreply.github.com"
+          git add data/kiez_state.json site/data/kiez.json
+          git commit -m "Neue Häuser: $(grep '^changed:' run.log | cut -c10-80)"
+          git pull --rebase
+          git push
+      - name: Publish the website
+        if: steps.up.outputs.changed == '1' || github.event_name != 'schedule'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - if: steps.up.outputs.changed == '1' || github.event_name != 'schedule'
+        uses: actions/deploy-pages@v4

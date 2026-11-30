@@ -1,0 +1,1298 @@
+{
+ "citizens": [
+  {
+   "id": 1,
+   "user": "clemens_muc_",
+   "comm": "de",
+   "x": -9.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 1,
+   "roof": 2,
+   "floors": 1,
+   "beam": 0,
+   "wall": 2,
+   "level": 2,
+   "upgraded_ep": 4,
+   "wishes": [
+    {
+     "ep": 4,
+     "type": "vehicle",
+     "de": "Nen Porsche – und ich stelle mich als Bürgermeister auf",
+     "card": "Porsche für Clemens!",
+     "props": [
+      {
+       "type": "car",
+       "model": "porsche",
+       "color": "#f2b21b"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "user": "barisyildiz",
+   "comm": "tr",
+   "x": 9.0,
+   "z": 2.0,
+   "face": 0,
+   "ep": 1,
+   "roof": 3,
+   "floors": 2,
+   "beam": 0,
+   "wall": 2
+  },
+  {
+   "id": 3,
+   "user": "lena.reisenbichler",
+   "comm": "at",
+   "x": 9.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 1,
+   "roof": 1,
+   "floors": 1,
+   "beam": 2,
+   "wall": 2
+  },
+  {
+   "id": 4,
+   "user": "xsx_ahmad",
+   "comm": "sy",
+   "x": -9.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 1,
+   "roof": 1,
+   "floors": 1,
+   "beam": 2,
+   "wall": 2
+  },
+  {
+   "id": 5,
+   "user": "z4bran0zwl0k1",
+   "comm": "pl",
+   "x": 9.0,
+   "z": 9.0,
+   "face": 3.141592653589793,
+   "ep": 1,
+   "roof": 3,
+   "floors": 1,
+   "beam": 1,
+   "wall": 1
+  },
+  {
+   "id": 6,
+   "user": "bita_20150",
+   "comm": "ir",
+   "x": -9.0,
+   "z": 9.0,
+   "face": 3.141592653589793,
+   "ep": 1,
+   "roof": 1,
+   "floors": 2,
+   "beam": 2,
+   "wall": 0,
+   "level": 3,
+   "upgraded_ep": 3,
+   "wishes": [
+    {
+     "ep": 2,
+     "type": "where",
+     "de": "Wo bin ich?",
+     "card": "Hier bist du, Bita!"
+    },
+    {
+     "ep": 3,
+     "type": "where",
+     "de": "Wo ist Iran?",
+     "card": "Iran ist hier, Bita!"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "user": "asvjustin",
+   "comm": "ru",
+   "x": 9.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 1,
+   "roof": 2,
+   "floors": 1,
+   "beam": 2,
+   "wall": 2
+  },
+  {
+   "id": 8,
+   "user": "legendaryfredrik",
+   "comm": "de",
+   "x": -13.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 1,
+   "roof": 1,
+   "floors": 2,
+   "beam": 0,
+   "wall": 2,
+   "level": 2,
+   "upgraded_ep": 4,
+   "wishes": [
+    {
+     "ep": 4,
+     "type": "vehicle",
+     "de": "Kann ich eine Mercedes S-Klasse?",
+     "card": "S-Klasse für Fredrik!",
+     "props": [
+      {
+       "type": "car",
+       "model": "sclass",
+       "color": "#1b1e22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "user": "paulo8xy_",
+   "comm": "de",
+   "x": -20.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 1,
+   "roof": 2,
+   "floors": 1,
+   "beam": 1,
+   "wall": 0,
+   "level": 3,
+   "upgraded_ep": 4,
+   "wishes": [
+    {
+     "ep": 2,
+     "type": "return",
+     "de": "kommt wieder: Italien",
+     "card": "Paulo ist zurück!"
+    },
+    {
+     "ep": 4,
+     "type": "flag",
+     "de": "Die größte deutsche Flagge auf meinem Haus",
+     "card": "Die größte Flagge!",
+     "props": [
+      {
+       "type": "flag",
+       "flag": "de",
+       "scale": 1.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "user": "naila_38383",
+   "comm": "de",
+   "x": -20.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 1,
+   "roof": 0,
+   "floors": 2,
+   "beam": 2,
+   "wall": 1
+  },
+  {
+   "id": 11,
+   "user": "2takt_sachse",
+   "comm": "de",
+   "x": -24.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 1,
+   "roof": 2,
+   "floors": 1,
+   "beam": 0,
+   "wall": 2
+  },
+  {
+   "id": 12,
+   "user": "e1235434",
+   "comm": "at",
+   "x": 13.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 1,
+   "roof": 2,
+   "floors": 1,
+   "beam": 2,
+   "wall": 0
+  },
+  {
+   "id": 13,
+   "user": "_mia_sck_",
+   "comm": "de",
+   "x": -24.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 1,
+   "roof": 1,
+   "floors": 2,
+   "beam": 2,
+   "wall": 1
+  },
+  {
+   "id": 14,
+   "user": "emma_bz88",
+   "comm": "de",
+   "x": -31.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 1,
+   "roof": 3,
+   "floors": 1,
+   "beam": 2,
+   "wall": 0
+  },
+  {
+   "id": 15,
+   "user": "be_nfnfnncnnfnfncbfbcb",
+   "comm": "sy",
+   "x": -9.0,
+   "z": -20.0,
+   "face": 0,
+   "ep": 1,
+   "roof": 2,
+   "floors": 2,
+   "beam": 1,
+   "wall": 0,
+   "level": 2,
+   "upgraded_ep": 3,
+   "wishes": [
+    {
+     "ep": 3,
+     "type": "greet",
+     "de": "Kann ich auch gegrüßt werden?",
+     "card": "Hallo, Nachbar!"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "user": "markeffer",
+   "comm": "de",
+   "x": -31.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 1,
+   "roof": 3,
+   "floors": 1,
+   "beam": 0,
+   "wall": 0
+  },
+  {
+   "id": 17,
+   "user": "emi57203",
+   "comm": "de",
+   "x": -31.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 1,
+   "roof": 3,
+   "floors": 2,
+   "beam": 0,
+   "wall": 2
+  },
+  {
+   "id": 18,
+   "user": "constantinthomann",
+   "comm": "de",
+   "x": -35.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 1,
+   "roof": 1,
+   "floors": 1,
+   "beam": 0,
+   "wall": 2
+  },
+  {
+   "id": 19,
+   "user": "sametcemal",
+   "comm": "tr",
+   "x": 13.0,
+   "z": 2.0,
+   "face": 0,
+   "ep": 1,
+   "roof": 1,
+   "floors": 2,
+   "beam": 0,
+   "wall": 0
+  },
+  {
+   "id": 20,
+   "user": "pelzpelz123",
+   "comm": "at",
+   "x": 13.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 1,
+   "roof": 0,
+   "floors": 1,
+   "beam": 2,
+   "wall": 0
+  },
+  {
+   "id": 21,
+   "user": "yenerkorkmaz",
+   "comm": "tr",
+   "x": 20.0,
+   "z": 2.0,
+   "face": 0,
+   "ep": 1,
+   "roof": 1,
+   "floors": 1,
+   "beam": 2,
+   "wall": 2
+  },
+  {
+   "id": 22,
+   "user": "ole.schrx5757",
+   "comm": "de",
+   "x": -35.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 1,
+   "roof": 2,
+   "floors": 1,
+   "beam": 0,
+   "wall": 1
+  },
+  {
+   "id": 23,
+   "user": "cheesechips73",
+   "comm": "de",
+   "x": -35.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 1,
+   "roof": 0,
+   "floors": 1,
+   "beam": 1,
+   "wall": 2,
+   "level": 2,
+   "upgraded_ep": 3,
+   "wishes": [
+    {
+     "ep": 3,
+     "type": "greet",
+     "de": "Wo ist mein Haus? Und kann ich gegrüßt werden?",
+     "card": "Hallo, Cheesechips!"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "user": "liane.braun1",
+   "comm": "de",
+   "x": -42.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 1,
+   "roof": 0,
+   "floors": 1,
+   "beam": 0,
+   "wall": 0,
+   "level": 4,
+   "upgraded_ep": 4,
+   "wishes": [
+    {
+     "ep": 2,
+     "type": "greet",
+     "de": "kann ich gegrüßt werden bitte",
+     "card": "Hallo Liane!"
+    },
+    {
+     "ep": 3,
+     "type": "mayor",
+     "de": "Kann ich Bürgermeisterin werden?",
+     "card": "Kandidatin: Liane"
+    },
+    {
+     "ep": 4,
+     "type": "vehicle",
+     "de": "Einen Lamborghini Urus in Blau – wie die Häuser",
+     "card": "Blauer Urus für Liane!",
+     "props": [
+      {
+       "type": "car",
+       "model": "urus",
+       "color": "#2f6fd6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "user": "jonaskranawendta",
+   "comm": "at",
+   "x": 20.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 2,
+   "roof": 0,
+   "floors": 1,
+   "beam": 0,
+   "wall": 1
+  },
+  {
+   "id": 26,
+   "user": "eric.schnr",
+   "comm": "de",
+   "x": -42.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 2,
+   "roof": 0,
+   "floors": 1,
+   "beam": 0,
+   "wall": 1
+  },
+  {
+   "id": 27,
+   "user": "martinschreder12",
+   "comm": "at",
+   "x": 24.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 2,
+   "roof": 1,
+   "floors": 2,
+   "beam": 2,
+   "wall": 2
+  },
+  {
+   "id": 28,
+   "user": "the_pro_master77",
+   "comm": "ba",
+   "x": -20.0,
+   "z": 9.0,
+   "face": 3.141592653589793,
+   "ep": 2,
+   "roof": 0,
+   "floors": 2,
+   "beam": 0,
+   "wall": 0
+  },
+  {
+   "id": 29,
+   "user": "david.daprile",
+   "comm": "lu",
+   "x": -20.0,
+   "z": 2.0,
+   "face": 0,
+   "ep": 2,
+   "roof": 3,
+   "floors": 1,
+   "beam": 1,
+   "wall": 2
+  },
+  {
+   "id": 30,
+   "user": "glitzereinh0rn",
+   "comm": "at",
+   "x": 20.0,
+   "z": -20.0,
+   "face": 0,
+   "ep": 2,
+   "roof": 0,
+   "floors": 1,
+   "beam": 1,
+   "wall": 2
+  },
+  {
+   "id": 31,
+   "user": "sam_el.45",
+   "comm": "lb",
+   "x": 2.0,
+   "z": 9.0,
+   "face": 3.141592653589793,
+   "ep": 2,
+   "roof": 1,
+   "floors": 1,
+   "beam": 0,
+   "wall": 0
+  },
+  {
+   "id": 32,
+   "user": "henry_pln13",
+   "comm": "de",
+   "x": -42.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 2,
+   "roof": 2,
+   "floors": 2,
+   "beam": 2,
+   "wall": 2
+  },
+  {
+   "id": 33,
+   "user": "l1on_myf",
+   "comm": "al",
+   "x": -9.0,
+   "z": 2.0,
+   "face": 0,
+   "ep": 2,
+   "roof": 0,
+   "floors": 2,
+   "beam": 1,
+   "wall": 2,
+   "wishes": [
+    {
+     "ep": 2,
+     "type": "district",
+     "de": "Kann ich albanisch?",
+     "card": "Albanisch? Klar!"
+    },
+    {
+     "ep": 3,
+     "type": "flag",
+     "de": "Ich will eine Albanien-Flagge über mein Haus",
+     "card": "Flagge!"
+    },
+    {
+     "ep": 4,
+     "type": "vehicle",
+     "de": "Kann ich einen E-Roller vor meiner Haustür?",
+     "card": "E-Roller für Lion!",
+     "props": [
+      {
+       "type": "car",
+       "model": "scooter",
+       "color": "#26c6da"
+      }
+     ]
+    }
+   ],
+   "level": 3,
+   "upgraded_ep": 4
+  },
+  {
+   "id": 34,
+   "user": "amo_adem",
+   "comm": "ku",
+   "x": 9.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 2,
+   "roof": 3,
+   "floors": 2,
+   "beam": 1,
+   "wall": 0
+  },
+  {
+   "id": 35,
+   "user": "k.z.r45",
+   "comm": "de",
+   "x": -46.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 2,
+   "roof": 3,
+   "floors": 1,
+   "beam": 0,
+   "wall": 0
+  },
+  {
+   "id": 36,
+   "user": "mr.goldnblack",
+   "comm": "de",
+   "x": -42.0,
+   "z": -20.0,
+   "face": 0,
+   "ep": 2,
+   "roof": 2,
+   "floors": 1,
+   "beam": 2,
+   "wall": 0
+  },
+  {
+   "id": 37,
+   "user": "privat.saschae36",
+   "comm": "ch",
+   "x": 9.0,
+   "z": 20.0,
+   "face": 3.141592653589793,
+   "ep": 3,
+   "roof": 3,
+   "floors": 1,
+   "beam": 1,
+   "wall": 2
+  },
+  {
+   "id": 38,
+   "user": "jonashell14",
+   "comm": "at",
+   "x": 20.0,
+   "z": -24.0,
+   "face": 3.141592653589793,
+   "ep": 3,
+   "roof": 2,
+   "floors": 1,
+   "beam": 1,
+   "wall": 0
+  },
+  {
+   "id": 39,
+   "user": "kaan_karabck11",
+   "comm": "tr",
+   "x": 20.0,
+   "z": 9.0,
+   "face": 3.141592653589793,
+   "ep": 3,
+   "roof": 3,
+   "floors": 1,
+   "beam": 2,
+   "wall": 2
+  },
+  {
+   "id": 40,
+   "user": "skychildemma",
+   "comm": "de",
+   "x": -46.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 3,
+   "roof": 1,
+   "floors": 1,
+   "beam": 2,
+   "wall": 1,
+   "style": 0,
+   "wishes": [
+    {
+     "ep": 3,
+     "type": "style",
+     "style": 0,
+     "de": "Kann ich in einem Fachwerkhaus wohnen?",
+     "card": "Fachwerk für Emma!"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "user": "lustige_ki_videos_007",
+   "comm": "it",
+   "x": -9.0,
+   "z": 13.0,
+   "face": 0,
+   "ep": 3,
+   "roof": 0,
+   "floors": 2,
+   "beam": 2,
+   "wall": 2
+  },
+  {
+   "id": 42,
+   "user": "dapoppi.12",
+   "comm": "de",
+   "x": -46.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 3,
+   "roof": 2,
+   "floors": 2,
+   "beam": 0,
+   "wall": 2,
+   "wishes": [
+    {
+     "ep": 3,
+     "type": "greet",
+     "de": "Ein Haus in Bayern",
+     "card": "Servus, Bayern!"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "user": "ju_su_210",
+   "comm": "de",
+   "x": -46.0,
+   "z": -20.0,
+   "face": 0,
+   "ep": 3,
+   "roof": 2,
+   "floors": 1,
+   "beam": 1,
+   "wall": 1
+  },
+  {
+   "id": 44,
+   "user": "spotify13_26_13_",
+   "comm": "de",
+   "x": -53.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 3,
+   "roof": 1,
+   "floors": 1,
+   "beam": 1,
+   "wall": 1,
+   "wishes": [
+    {
+     "ep": 3,
+     "type": "car",
+     "de": "Ein schönes Haus mit Auto",
+     "card": "Mit Auto!"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "user": "ilario12.priv",
+   "comm": "it",
+   "x": -13.0,
+   "z": 20.0,
+   "face": 3.141592653589793,
+   "ep": 3,
+   "roof": 2,
+   "floors": 1,
+   "beam": 2,
+   "wall": 2
+  },
+  {
+   "id": 46,
+   "user": "im2stoned4you",
+   "comm": "ch",
+   "x": 9.0,
+   "z": 24.0,
+   "face": 0,
+   "ep": 3,
+   "roof": 2,
+   "floors": 2,
+   "beam": 1,
+   "wall": 0,
+   "wishes": [
+    {
+     "ep": 3,
+     "type": "garage",
+     "de": "Darf ich ’ne Garage, um eure Autos zu reparieren?",
+     "card": "Garage"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "user": "realmaxx01",
+   "comm": "at",
+   "x": 24.0,
+   "z": -20.0,
+   "face": 0,
+   "ep": 3,
+   "roof": 1,
+   "floors": 1,
+   "beam": 1,
+   "wall": 0
+  },
+  {
+   "id": 48,
+   "user": "cooperkups2407",
+   "comm": "de",
+   "x": -53.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 3,
+   "roof": 3,
+   "floors": 1,
+   "beam": 0,
+   "wall": 0
+  },
+  {
+   "id": 49,
+   "user": "tiktok_chaos76",
+   "comm": "de",
+   "x": -53.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 3,
+   "roof": 0,
+   "floors": 1,
+   "beam": 0,
+   "wall": 2
+  },
+  {
+   "id": 50,
+   "user": "flexiog3",
+   "comm": "de",
+   "x": -53.0,
+   "z": -20.0,
+   "face": 0,
+   "ep": 3,
+   "roof": 1,
+   "floors": 1,
+   "beam": 0,
+   "wall": 0
+  },
+  {
+   "id": 51,
+   "user": "norbertraich3924",
+   "comm": "it",
+   "x": -13.0,
+   "z": 24.0,
+   "face": 0,
+   "ep": 3,
+   "roof": 1,
+   "floors": 2,
+   "beam": 0,
+   "wall": 1
+  },
+  {
+   "id": 52,
+   "user": "enes.zengin55",
+   "comm": "tr",
+   "x": 24.0,
+   "z": 2.0,
+   "face": 0,
+   "ep": 4,
+   "roof": 0,
+   "floors": 1,
+   "beam": 1,
+   "wall": 1,
+   "style": 4,
+   "wishes": [
+    {
+     "ep": 4,
+     "type": "style",
+     "style": 4,
+     "de": "Darf ich eine Villa haben?",
+     "card": "Villa für Enes!"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "user": "thea_hallo",
+   "comm": "ru",
+   "x": 13.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 4,
+   "roof": 3,
+   "floors": 1,
+   "beam": 2,
+   "wall": 2
+  },
+  {
+   "id": 54,
+   "user": "darius55103",
+   "comm": "de",
+   "x": -57.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 4,
+   "roof": 2,
+   "floors": 1,
+   "beam": 2,
+   "wall": 2
+  },
+  {
+   "id": 55,
+   "user": "damu.o53",
+   "comm": "hr",
+   "x": -13.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 4,
+   "roof": 0,
+   "floors": 2,
+   "beam": 1,
+   "wall": 2
+  },
+  {
+   "id": 56,
+   "user": "seungmin_ta3",
+   "comm": "ch",
+   "x": 9.0,
+   "z": 31.0,
+   "face": 3.141592653589793,
+   "ep": 4,
+   "roof": 0,
+   "floors": 1,
+   "beam": 0,
+   "wall": 2
+  },
+  {
+   "id": 57,
+   "user": "felixflitzer",
+   "comm": "de",
+   "x": -57.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 4,
+   "roof": 0,
+   "floors": 1,
+   "beam": 2,
+   "wall": 2,
+   "wishes": [
+    {
+     "ep": 4,
+     "type": "vehicle",
+     "de": "Ich hätte gerne einen Porsche",
+     "card": "Porsche für Felix!",
+     "props": [
+      {
+       "type": "car",
+       "model": "porsche",
+       "color": "#c8102e"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "user": "lenno5577",
+   "comm": "de",
+   "x": -53.0,
+   "z": -24.0,
+   "face": 3.141592653589793,
+   "ep": 4,
+   "roof": 3,
+   "floors": 1,
+   "beam": 1,
+   "wall": 1
+  },
+  {
+   "id": 59,
+   "user": "the_twint0wers",
+   "comm": "ru",
+   "x": 20.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 4,
+   "roof": 2,
+   "floors": 1,
+   "beam": 2,
+   "wall": 0
+  },
+  {
+   "id": 60,
+   "user": "raddatzpiet",
+   "comm": "de",
+   "x": -57.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 4,
+   "roof": 0,
+   "floors": 2,
+   "beam": 1,
+   "wall": 2
+  },
+  {
+   "id": 61,
+   "user": "eduardpadurean2015",
+   "comm": "ro",
+   "x": 2.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 4,
+   "roof": 3,
+   "floors": 1,
+   "beam": 2,
+   "wall": 2
+  },
+  {
+   "id": 62,
+   "user": "al_deg57",
+   "comm": "tr",
+   "x": 24.0,
+   "z": 9.0,
+   "face": 3.141592653589793,
+   "ep": 4,
+   "roof": 1,
+   "floors": 1,
+   "beam": 0,
+   "wall": 2
+  },
+  {
+   "id": 63,
+   "user": "blaser.patrick_",
+   "comm": "ch",
+   "x": 13.0,
+   "z": 31.0,
+   "face": 3.141592653589793,
+   "ep": 4,
+   "roof": 3,
+   "floors": 1,
+   "beam": 1,
+   "wall": 2,
+   "wishes": [
+    {
+     "ep": 4,
+     "type": "vehicle",
+     "de": "Einen Deutz-Traktor vor der Tür",
+     "card": "Traktor für Patrick!",
+     "props": [
+      {
+       "type": "car",
+       "model": "tractor",
+       "color": "#3f9b3a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "user": "sefersgr61",
+   "comm": "tr",
+   "x": 31.0,
+   "z": 2.0,
+   "face": 0,
+   "ep": 4,
+   "roof": 2,
+   "floors": 1,
+   "beam": 1,
+   "wall": 0
+  },
+  {
+   "id": 65,
+   "user": "tobias.sr2411",
+   "comm": "de",
+   "x": -57.0,
+   "z": -20.0,
+   "face": 0,
+   "ep": 4,
+   "roof": 2,
+   "floors": 1,
+   "beam": 0,
+   "wall": 2
+  },
+  {
+   "id": 66,
+   "user": "manchris007",
+   "comm": "de",
+   "x": -57.0,
+   "z": -24.0,
+   "face": 3.141592653589793,
+   "ep": 4,
+   "roof": 1,
+   "floors": 1,
+   "beam": 2,
+   "wall": 2
+  },
+  {
+   "id": 67,
+   "user": "lucas2601w",
+   "comm": "de",
+   "x": -64.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 4,
+   "roof": 2,
+   "floors": 2,
+   "beam": 0,
+   "wall": 0
+  },
+  {
+   "id": 68,
+   "user": "leondebear",
+   "comm": "at",
+   "x": 24.0,
+   "z": -24.0,
+   "face": 3.141592653589793,
+   "ep": 4,
+   "roof": 3,
+   "floors": 1,
+   "beam": 1,
+   "wall": 2
+  },
+  {
+   "id": 69,
+   "user": "polak092",
+   "comm": "pl",
+   "x": 13.0,
+   "z": 9.0,
+   "face": 3.141592653589793,
+   "ep": 4,
+   "roof": 0,
+   "floors": 2,
+   "beam": 0,
+   "wall": 0
+  },
+  {
+   "id": 70,
+   "user": "schencksilias",
+   "comm": "se",
+   "x": -9.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 4,
+   "roof": 0,
+   "floors": 1,
+   "beam": 0,
+   "wall": 1
+  },
+  {
+   "id": 71,
+   "user": "potat_o2780",
+   "comm": "ch",
+   "x": 9.0,
+   "z": 35.0,
+   "face": 0,
+   "ep": 4,
+   "roof": 3,
+   "floors": 1,
+   "beam": 2,
+   "wall": 0
+  },
+  {
+   "id": 72,
+   "user": "donauschwabe_1977",
+   "comm": "de",
+   "x": -64.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 4,
+   "roof": 3,
+   "floors": 2,
+   "beam": 2,
+   "wall": 0
+  },
+  {
+   "id": 73,
+   "user": "eric.p.t.r",
+   "comm": "de",
+   "x": -64.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 4,
+   "roof": 1,
+   "floors": 1,
+   "beam": 0,
+   "wall": 1,
+   "style": 0,
+   "wishes": [
+    {
+     "ep": 4,
+     "type": "style",
+     "style": 0,
+     "de": "Fachwerkhaus mit Scheune und Deutschland-Flagge",
+     "card": "Fachwerk für Eric!",
+     "props": [
+      {
+       "type": "flag",
+       "flag": "de",
+       "scale": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "user": "danzer1755",
+   "comm": "at",
+   "x": 31.0,
+   "z": -20.0,
+   "face": 0,
+   "ep": 4,
+   "roof": 0,
+   "floors": 1,
+   "beam": 1,
+   "wall": 0,
+   "style": 4,
+   "wishes": [
+    {
+     "ep": 4,
+     "type": "style",
+     "style": 4,
+     "de": "Eine massive Villa",
+     "card": "Villa für Danzer!"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "user": "itss_samet",
+   "comm": "tr",
+   "x": 31.0,
+   "z": 9.0,
+   "face": 3.141592653589793,
+   "ep": 4,
+   "roof": 2,
+   "floors": 1,
+   "beam": 0,
+   "wall": 0
+  },
+  {
+   "id": 76,
+   "user": "unknownuuser0",
+   "comm": "de",
+   "x": -64.0,
+   "z": -20.0,
+   "face": 0,
+   "ep": 4,
+   "roof": 0,
+   "floors": 2,
+   "beam": 1,
+   "wall": 1
+  },
+  {
+   "id": 77,
+   "user": "lucaslp15",
+   "comm": "de",
+   "x": -68.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 4,
+   "roof": 3,
+   "floors": 2,
+   "beam": 2,
+   "wall": 0
+  },
+  {
+   "id": 78,
+   "user": "natha",
+   "comm": "de",
+   "x": -64.0,
+   "z": -24.0,
+   "face": 3.141592653589793,
+   "ep": 4,
+   "roof": 1,
+   "floors": 2,
+   "beam": 1,
+   "wall": 0
+  }
+ ],
+ "sectors": {
+  "de": 0,
+  "tr": 7,
+  "sy": 2,
+  "af": 9,
+  "ma": 11,
+  "iq": 1,
+  "pl": 8,
+  "ua": 3,
+  "lb": 10,
+  "at": 5,
+  "ir": 12,
+  "ru": 6,
+  "ba": 13.0,
+  "lu": 13.6667,
+  "al": 13.3333,
+  "ku": 4,
+  "ch": 9.5,
+  "it": 11.5,
+  "hr": 1.3333,
+  "ro": 3.5,
+  "se": 1.6667
+ },
+ "meta": {
+  "houses": 78,
+  "goal": 100,
+  "wall": 73.35
+ }
+}

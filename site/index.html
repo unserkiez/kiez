@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Unser Kiez – Finde dein Haus</title>
+<meta name="description" content="Unser Kiez: ein 3D-Dorf, gebaut von den Followern. Jeder Kommentar wird ein Haus mit deinem Namen. Such deinen Namen und sieh dein Haus.">
+<meta property="og:title" content="Unser Kiez – Finde dein Haus">
+<meta property="og:description" content="Jeder Kommentar = ein Haus mit deinem Namen. Such deinen Namen!">
+<meta name="theme-color" content="#2b2118">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+<style>
+  @font-face { font-family: 'Cairo'; src: url('fonts/Cairo.ttf'); font-weight: 200 1000; font-display: swap; }
+  :root { --ink: #2b2118; --paper: #fffaf1; --gold: #f2c14e; --green: #2f9e57; --dark: rgba(38,32,26,.92); }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #cfe4f2; font-family: 'Cairo', system-ui, sans-serif; color: var(--ink); }
+  canvas#c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  .ui { position: fixed; z-index: 5; }
+  button { font: inherit; cursor: pointer; border: 0; }
+
+  #top { top: max(12px, env(safe-area-inset-top)); left: 12px; right: 12px; display: flex; flex-direction: column; gap: 10px; align-items: center; pointer-events: none; }
+  #brand { pointer-events: auto; display: flex; align-items: center; gap: 10px; background: var(--dark); color: #fff; border-radius: 18px; padding: 6px 16px 8px; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+  #brand b { font-size: 20px; font-weight: 900; color: var(--gold); }
+  #brand span { font-size: 15px; font-weight: 700; opacity: .9; }
+  #brand .bar { width: 70px; height: 6px; border-radius: 3px; background: rgba(255,255,255,.2); overflow: hidden; }
+  #brand .bar i { display: block; height: 100%; background: var(--gold); }
+  #search { pointer-events: auto; display: flex; width: min(520px, 100%); background: #fff; border-radius: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.22); overflow: hidden; }
+  #search input { flex: 1; min-width: 0; border: 0; outline: 0; font: 700 18px 'Cairo', sans-serif; padding: 10px 16px; color: var(--ink); direction: ltr; }
+  #search button { background: var(--ink); color: #fff; font-weight: 800; font-size: 17px; padding: 0 18px; }
+  #hint { pointer-events: none; font-size: 13px; font-weight: 700; color: var(--ink); background: rgba(255,250,241,.85); border-radius: 12px; padding: 2px 12px 4px; }
+  #sugg { pointer-events: auto; width: min(520px, 100%); background: #fff; border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,.2); overflow: hidden; display: none; margin-top: -4px; }
+  #sugg div { padding: 7px 16px; font-weight: 700; display: flex; align-items: center; gap: 10px; cursor: pointer; direction: ltr; }
+  #sugg div:hover, #sugg div.on { background: #f6eedf; }
+  #sugg i { width: 12px; height: 12px; border-radius: 4px; display: inline-block; }
+
+  #card { left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translate(-50%, 140%); width: min(520px, calc(100% - 24px)); background: var(--paper); border-radius: 24px; padding: 14px 18px 16px; box-shadow: 0 12px 34px rgba(0,0,0,.3); transition: transform .35s cubic-bezier(.2,.9,.3,1.2); }
+  #card.show { transform: translate(-50%, 0); }
+  #card .row { display: flex; align-items: center; gap: 14px; }
+  #card .av { width: 62px; height: 62px; border-radius: 50%; border: 5px solid var(--gold); flex: none; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 30px; font-weight: 900; }
+  #card .u { font-size: 24px; font-weight: 900; line-height: 1.1; direction: ltr; word-break: break-all; }
+  #card .k { display: inline-block; margin-top: 4px; font-size: 15px; font-weight: 800; color: #fff; border-radius: 10px; padding: 0 10px 2px; }
+  #card .meta { font-size: 14px; font-weight: 700; opacity: .7; margin-top: 6px; }
+  #card .btns { display: flex; gap: 8px; margin-top: 12px; }
+  #card .btns button { flex: 1; border-radius: 14px; padding: 8px 10px 10px; font-weight: 800; font-size: 15px; background: #efe5d3; color: var(--ink); }
+  #card .btns button.p { background: var(--ink); color: #fff; }
+  #card .x { position: absolute; right: 10px; top: 6px; background: none; font-size: 24px; opacity: .5; }
+
+  #side { right: 12px; bottom: max(14px, env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 8px; }
+  #side button { width: 52px; height: 52px; border-radius: 16px; background: var(--dark); color: #fff; font-size: 24px; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+  body.carded #side { bottom: 190px; }
+
+  .sheet { position: fixed; inset: 0; z-index: 10; background: rgba(20,14,8,.45); display: none; align-items: flex-end; justify-content: center; }
+  .sheet.show { display: flex; }
+  .sheet .in { width: min(560px, 100%); max-height: 82vh; overflow: auto; background: var(--paper); border-radius: 26px 26px 0 0; padding: 18px 20px max(22px, env(safe-area-inset-bottom)); }
+  .sheet h2 { margin: 0 0 10px; font-size: 26px; font-weight: 900; }
+  .step { display: flex; gap: 12px; align-items: flex-start; margin: 12px 0; font-size: 18px; font-weight: 700; line-height: 1.35; }
+  .step b { flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--green); color: #fff; font-size: 22px; display: flex; align-items: center; justify-content: center; }
+  .step em { font-style: normal; background: var(--gold); border-radius: 8px; padding: 0 6px; }
+  .close { width: 100%; margin-top: 10px; border-radius: 16px; padding: 10px; background: var(--ink); color: #fff; font-weight: 800; font-size: 18px; }
+  .lb { display: flex; align-items: center; gap: 10px; margin: 7px 0; font-weight: 800; font-size: 17px; }
+  .lb .r { width: 26px; opacity: .55; text-align: right; } .lb .n { width: 140px; } .lb .c { width: 40px; text-align: right; }
+  .lb .bar { flex: 1; height: 12px; border-radius: 6px; background: #ece2cf; overflow: hidden; } .lb .bar i { display: block; height: 100%; border-radius: 6px; }
+
+  #toast { left: 50%; top: 42%; transform: translate(-50%, -50%); background: var(--dark); color: #fff; border-radius: 18px; padding: 12px 20px 14px; font-weight: 800; font-size: 17px; text-align: center; max-width: 88vw; display: none; }
+  #load { position: fixed; inset: 0; z-index: 20; background: #f6eedf; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; transition: opacity .5s; }
+  #load b { font-size: 40px; font-weight: 900; } #load span { font-weight: 700; opacity: .65; }
+  #load .bar { width: 200px; height: 8px; border-radius: 4px; background: #e3d6bf; overflow: hidden; } #load .bar i { display: block; height: 100%; width: 0; background: var(--gold); transition: width .2s; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="top" class="ui">
+  <div id="brand"><b>Unser Kiez</b><span id="count">…</span><div class="bar"><i id="goalbar"></i></div></div>
+  <form id="search" autocomplete="off"><input id="q" placeholder="@dein Name" spellcheck="false" autocapitalize="off"><button>Finden</button></form>
+  <div id="sugg"></div>
+  <div id="hint">Tippe auf ein Haus · ziehen zum Drehen</div>
+</div>
+
+<div id="side" class="ui">
+  <button id="bHow" title="Wie bekomme ich ein Haus?">🏠</button>
+  <button id="bRank" title="Rangliste">🏆</button>
+  <button id="bTop" title="Von oben">🗺️</button>
+</div>
+
+<div id="card" class="ui"><button class="x" id="cx">×</button>
+  <div class="row"><div class="av" id="cav"></div><div><div class="u" id="cu"></div><div class="k" id="ck"></div></div></div>
+  <div class="meta" id="cm"></div>
+  <div class="btns"><button class="p" id="cshare">Teilen</button><button id="cgo">Zum Haus</button></div>
+</div>
+
+<div class="sheet" id="how"><div class="in">
+  <h2>So bekommst du dein Haus</h2>
+  <div class="step"><b>1</b><div>Folge <em>@unser.kiez</em> auf Instagram, TikTok oder YouTube.</div></div>
+  <div class="step"><b>2</b><div>Schreib unter das <em>neueste Video</em> deine Herkunft – ein Wort reicht: <em>Deutsch</em>, <em>Türkisch</em>, <em>Polska</em> …</div></div>
+  <div class="step"><b>3</b><div>Dein Haus wird in deinem Kiez gebaut – <em>mit deinem Namen drauf</em>. Such dann hier deinen Namen!</div></div>
+  <div class="step"><b>★</b><div>Jede Community hat ihr eigenes Viertel. Welche wird die größte?</div></div>
+  <button class="close" data-close>Los geht's</button>
+</div></div>
+
+<div class="sheet" id="rank"><div class="in">
+  <h2>Welcher Kiez ist der größte?</h2>
+  <div id="rows"></div>
+  <button class="close" data-close>Schließen</button>
+</div></div>
+
+<div id="toast" class="ui"></div>
+<div id="load"><b>Unser Kiez</b><span>Wir bauen den Kiez …</span><div class="bar"><i id="lbar"></i></div></div>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>

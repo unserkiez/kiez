@@ -1,0 +1,18 @@
+# Only the website and the live updater are public. Everything else (engine, renders, voices, keys) stays on the laptop.
+/*
+!/.gitignore
+!/.github/
+!/site/
+!/tools/
+/tools/*
+!/tools/update_kiez.py
+!/tools/update_village.py
+!/tools/merge_comments.py
+!/tools/meta_comments.py
+!/tools/yt_comments.py
+!/tools/build_site.py
+!/tools/live_update.py
+!/data/
+/data/*
+!/data/kiez_state.json
+__pycache__/
