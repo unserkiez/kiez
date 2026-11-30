@@ -1797,6 +1797,34 @@
    "beam": 0,
    "wall": 1,
    "live": "ig"
+  },
+  {
+   "id": 117,
+   "user": "nxlxmichaxl.x",
+   "comm": "de",
+   "x": -86.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 0,
+   "floors": 1,
+   "beam": 2,
+   "wall": 0,
+   "live": "ig"
+  },
+  {
+   "id": 118,
+   "user": "mischademmel",
+   "comm": "de",
+   "x": -86.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 1,
+   "floors": 1,
+   "beam": 0,
+   "wall": 1,
+   "live": "ig"
   }
  ],
  "sectors": {
@@ -1823,9 +1851,9 @@
   "se": 1.6667
  },
  "meta": {
-  "houses": 116,
+  "houses": 118,
   "goal": 250,
-  "wall": 91.41,
+  "wall": 91.98,
   "next_ep": 5
  }
 }
