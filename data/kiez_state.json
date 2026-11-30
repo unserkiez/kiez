@@ -1783,6 +1783,20 @@
    "beam": 2,
    "wall": 1,
    "live": "ig"
+  },
+  {
+   "id": 116,
+   "user": "johann_512",
+   "comm": "de",
+   "x": -79.0,
+   "z": -35.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 1,
+   "floors": 1,
+   "beam": 0,
+   "wall": 1,
+   "live": "ig"
   }
  ],
  "sectors": {
@@ -1809,9 +1823,9 @@
   "se": 1.6667
  },
  "meta": {
-  "houses": 115,
+  "houses": 116,
   "goal": 250,
-  "wall": 91.02,
+  "wall": 91.41,
   "next_ep": 5
  }
 }
