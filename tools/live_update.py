@@ -5,7 +5,8 @@
 Reads Instagram + Facebook (config/meta_pages.json, page "Unser Kiez") and YouTube (config/youtube_key.txt),
 gives every NEW commenter who names a community the next free plot in its wedge (same rule as the episodes),
 stamps the house with the coming episode number (meta.next_ep) so the next episode shows it as new,
-then rebuilds site/data/kiez.json. Wishes and upgrades stay manual (human-checked) in the episode run.
+reads every commenter's wish and counts his Bausteine (tools/wishes.py: friends who came because of him),
+then rebuilds site/data/kiez.json. What is actually BUILT stays manual (human-checked) in the episode run.
 TikTok has no free comment API with usernames: it is merged by hand in the episode run.
 Exit code 0 always; prints "changed" when the state changed (the workflow commits only then).
 """
@@ -17,6 +18,7 @@ from update_kiez import STATE, community_of, place_house, finish_meta  # noqa: E
 from update_village import plot_list  # noqa: E402
 from merge_comments import norm  # noqa: E402
 import build_site  # noqa: E402
+import wishes  # noqa: E402
 
 OWN = {"unser.kiez", "unserkiez", "unser kiez"}
 MAX_PER_RUN = 400  # a flood guard; the rest comes in the next run
@@ -47,9 +49,11 @@ def main():
     plots = plot_list()
     taken = {(c["x"], c["z"]) for c in st["citizens"]}
     known = {c["user"] for c in st["citizens"]}
-    added = []
+    added, rows = [], []
     for c in read_sources(days):
         u = norm(c.get("user", ""), c.get("src", ""))
+        if u and u not in OWN:
+            rows.append({**c, "user": u})
         if not u or u in known or u in OWN:
             continue
         k = community_of(c.get("text", ""))
@@ -60,13 +64,14 @@ def main():
         known.add(u); added.append(rec)
         if len(added) >= MAX_PER_RUN:
             break
-    if not added:
+    touched = wishes.apply(st, rows, OWN)
+    if not added and not touched:
         print("no new houses")
         return
     finish_meta(st, next_ep=ep)
     json.dump(st, open(STATE, "w", encoding="utf8"), ensure_ascii=False, indent=1)
     build_site.export()
-    print("changed:", len(added), "new houses for episode", ep, "->", ", ".join("@" + r["user"] for r in added[:20]))
+    print("changed:", len(added), "new houses for episode", ep, "+", touched, "wishes/Bausteine ->", ", ".join("@" + r["user"] for r in added[:20]))
 
 
 if __name__ == "__main__":

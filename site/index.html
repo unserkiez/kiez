@@ -43,11 +43,19 @@
   #card .btns { display: flex; gap: 8px; margin-top: 12px; }
   #card .btns button { flex: 1; border-radius: 14px; padding: 8px 10px 10px; font-weight: 800; font-size: 15px; background: #efe5d3; color: var(--ink); }
   #card .btns button.p { background: var(--ink); color: #fff; }
+  #wish { margin-top: 10px; background: #fff; border-radius: 16px; padding: 9px 12px 10px; font-weight: 700; font-size: 15px; line-height: 1.35; }
+  #wish .t { font-weight: 900; font-size: 16px; direction: ltr; }
+  #wish .st { display: flex; align-items: center; gap: 8px; margin-top: 6px; font-weight: 900; }
+  #wish .st .bar { flex: 1; height: 12px; border-radius: 6px; background: #ece2cf; overflow: hidden; } #wish .st .bar i { display: block; height: 100%; background: #e0782f; border-radius: 6px; }
+  #wish .ok { color: var(--green); font-weight: 900; } #wish .no { color: #b23a48; font-weight: 900; }
+  .price { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; font-size: 16px; font-weight: 700; margin: 6px 0 4px 50px; }
+  .price b { font-weight: 900; white-space: nowrap; }
+  #card .btns button.inv { background: #e0782f; color: #fff; }
   #card .x { position: absolute; right: 10px; top: 6px; background: none; font-size: 24px; opacity: .5; }
 
   #side { right: 12px; bottom: max(14px, env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 8px; }
   #side button { width: 52px; height: 52px; border-radius: 16px; background: var(--dark); color: #fff; font-size: 24px; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
-  body.carded #side { bottom: 190px; }
+  body.carded #side { bottom: 390px; }
 
   .sheet { position: fixed; inset: 0; z-index: 10; background: rgba(20,14,8,.45); display: none; align-items: flex-end; justify-content: center; }
   .sheet.show { display: flex; }
@@ -89,7 +97,8 @@
 <div id="card" class="ui"><button class="x" id="cx">×</button>
   <div class="row"><div class="av" id="cav"></div><div><div class="u" id="cu"></div><div class="k" id="ck"></div></div></div>
   <div class="meta" id="cm"></div>
-  <div class="btns"><button class="p" id="cshare">Teilen</button><button id="cgo">Zum Haus</button></div>
+  <div id="wish"></div>
+  <div class="btns"><button class="inv" id="cinv">🧱 Freunde holen</button><button class="p" id="cshare">Teilen</button><button id="cgo">Zum Haus</button></div>
 </div>
 
 <div class="sheet" id="how"><div class="in">
@@ -98,6 +107,13 @@
   <div class="step"><b>2</b><div>Schreib unter das <em>neueste Video</em> deine Herkunft – ein Wort reicht: <em>Deutsch</em>, <em>Türkisch</em>, <em>Polska</em> …</div></div>
   <div class="step"><b>3</b><div>Dein Haus wird in deinem Kiez gebaut – <em>mit deinem Namen drauf</em>. Such dann hier deinen Namen!</div></div>
   <div class="step"><b>★</b><div>Jede Community hat ihr eigenes Viertel. Welche wird die größte?</div></div>
+  <h2 style="margin-top:18px">Wünsche &amp; Bausteine 🧱</h2>
+  <div class="step"><b>1</b><div>Schreib deinen <em>Wunsch</em> zu deinem Kommentar: Porsche, Villa, Traktor, Katze …</div></div>
+  <div class="step"><b>2</b><div>Schick das Video einem Freund. Er schreibt seine Herkunft und <em>von @deinName</em> – dann bekommst <em>du</em> einen Baustein 🧱 und <em>er</em> sein eigenes Haus.</div></div>
+  <div class="step"><b>3</b><div>Hast du genug Bausteine, wird dein Wunsch im Video gebaut:</div></div>
+  <div class="price"><b>🧱 1</b><span>Haustier, Gruß</span><b>🧱 2</b><span>Flagge, Fachwerk, zweiter Stock</span><b>🧱 3</b><span>Auto, Traktor, Motorrad, Garage, Laden</span><b>🧱 5</b><span>Villa, Bauernhof, Jet, Stadion – Mega-Wünsche</span></div>
+  <div class="step"><b>👑</b><div><em>Gründer</em> (Haus bis Folge 4) bekommen ihren Wunsch gratis.</div></div>
+  <div class="step"><b>✋</b><div>Waffen, Panzer und echte Menschen bauen wir nicht.</div></div>
   <button class="close" data-close>Los geht's</button>
 </div></div>
 

@@ -12,6 +12,7 @@
 !/tools/yt_comments.py
 !/tools/build_site.py
 !/tools/live_update.py
+!/tools/wishes.py
 !/data/
 /data/*
 !/data/kiez_state.json

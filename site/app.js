@@ -195,6 +195,7 @@ function select(user, fly = true) {
   $('cav').textContent = h.c.user.replace(/[^a-z0-9]/gi, '').charAt(0).toUpperCase() || '@'; $('cav').style.background = comm?.color || '#999';
   $('cu').textContent = '@' + h.c.user; $('ck').textContent = kiezName(comm); $('ck').style.background = comm?.color || '#999';
   $('cm').textContent = `Haus Nr. ${h.c.id}` + (h.c.ep != null ? ` · gebaut in Folge ${h.c.ep}` : '') + ((h.c.level || 1) >= 2 ? ' · ⭐ Upgrade' : '');
+  showWish(h.c);
   $('card').classList.add('show'); document.body.classList.add('carded');
   if (fly) flyToHouse(h);
   const u = new URL(location.href); u.searchParams.set('haus', h.c.user); history.replaceState(null, '', u);
@@ -206,6 +207,25 @@ $('cshare').onclick = async () => {
   if (!selected) return; const url = location.origin + location.pathname + '?haus=' + encodeURIComponent(selected.c.user);
   const text = `Mein Haus in Unser Kiez: @${selected.c.user} 🏠`;
   try { if (navigator.share) await navigator.share({ title: 'Unser Kiez', text, url }); else { await navigator.clipboard.writeText(url); toast('Link kopiert ✓'); } } catch (e) {}
+};
+const esc = t => String(t).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+function showWish(c) {
+  const w = c.wish, st = c.stones || 0, box = $('wish');
+  let html;
+  if (c.done) html = '<span class="ok">✓ Dein Wunsch wurde gebaut!</span>' + (st ? ` · 🧱 ${st} Bausteine` : '');
+  else if (w && w.no) html = `<div class="t">„${esc(w.t)}“</div><span class="no">Das bauen wir leider nicht.</span> Wünsch dir was anderes – schreib es unter das neueste Video!`;
+  else if (w && c.founder) html = `<div class="t">„${esc(w.t)}“</div><span class="ok">👑 Gründer: gratis!</span> Kommt in einer der nächsten Folgen.`;
+  else if (w) {
+    const left = Math.max(0, w.cost - st);
+    html = `Dein Wunsch: <div class="t">„${esc(w.t)}“</div><div class="st">🧱 ${st}/${w.cost}<span class="bar"><i style="width:${Math.min(100, 100 * st / w.cost)}%"></i></span></div>`
+      + (left ? `Noch <b>${left}</b> ${left === 1 ? 'Freund' : 'Freunde'}: Schick ihnen das Video – sie schreiben ihre Herkunft + <b>von @${esc(c.user)}</b>.` : '<span class="ok">Genug Bausteine! Dein Wunsch kommt ins nächste Video.</span>');
+  } else html = (c.founder ? '👑 Gründer · ' : '') + `Noch kein Wunsch. Schreib ihn unter das neueste Video!` + (st ? ` · 🧱 ${st} Bausteine` : '');
+  box.innerHTML = html;
+}
+$('cinv').onclick = async () => {
+  if (!selected) return; const u = selected.c.user, url = location.origin + location.pathname + '?haus=' + encodeURIComponent(u);
+  const text = `Ich wohne in Unser Kiez 🏠 Willst du auch ein Haus mit deinem Namen? Folge @unser.kiez und schreib unter das neueste Video deine Herkunft + „von @${u}“ – dann bekommst du dein Haus und ich einen Baustein 🧱`;
+  try { if (navigator.share) await navigator.share({ title: 'Unser Kiez', text, url }); else { await navigator.clipboard.writeText(text + ' ' + url); toast('Einladung kopiert ✓ – schick sie deinen Freunden!'); } } catch (e) {}
 };
 let toastT = 0;
 function toast(msg, ms = 2600) { const t = $('toast'); t.textContent = msg; t.style.display = 'block'; clearTimeout(toastT); toastT = setTimeout(() => t.style.display = 'none', ms); }

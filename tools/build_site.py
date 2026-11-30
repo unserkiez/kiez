@@ -3,7 +3,7 @@
     python tools/build_site.py
 
 - copies the house/car/robot modules from engine/ to site/lib/ (one source of truth: the video engine)
-- exports data/kiez_state.json -> site/data/kiez.json (only what the page needs, no keys, no comment texts)
+- exports data/kiez_state.json -> site/data/kiez.json (only what the page needs, no keys; of a comment only the shortened wish)
 """
 import json, os, shutil, sys, time
 
@@ -12,6 +12,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 from update_kiez import COMMUNITIES, WIDTH_OF, SECTORS, LAUNCH_HIDDEN  # noqa: E402
 
 SITE = os.path.join(ROOT, "site")
+FOUNDERS_UNTIL = 4  # houses built up to Folge 4 are Gründer: their wish is free
 LIBS = ["houses.js", "models.js", "cars.js", "residents.js"]
 
 
@@ -24,6 +25,15 @@ def export():
         props = [p for w in c.get("wishes", []) for p in (w.get("props") or [])]
         if props:
             r["props"] = props
+        if c.get("ep", 99) <= FOUNDERS_UNTIL:
+            r["founder"] = 1
+        if c.get("stones"):
+            r["stones"] = c["stones"]
+        w = c.get("wish")
+        if w and not c.get("wish_done"):
+            r["wish"] = {"t": w["text"], "cost": w["cost"], "l": w["label"], **({"no": 1} if w.get("never") else {})}
+        if c.get("wish_done"):
+            r["done"] = 1
         cits.append(r)
     counts = {}
     for c in cits:
