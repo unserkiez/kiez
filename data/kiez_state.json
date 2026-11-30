@@ -1713,6 +1713,76 @@
    "beam": 1,
    "wall": 2,
    "live": "ig"
+  },
+  {
+   "id": 111,
+   "user": "vincent_dobbertiner_drachenkop",
+   "comm": "de",
+   "x": -79.0,
+   "z": -24.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 2,
+   "floors": 2,
+   "beam": 1,
+   "wall": 1,
+   "live": "ig"
+  },
+  {
+   "id": 112,
+   "user": "veit_744",
+   "comm": "de",
+   "x": -75.0,
+   "z": -35.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 0,
+   "floors": 1,
+   "beam": 0,
+   "wall": 2,
+   "live": "ig"
+  },
+  {
+   "id": 113,
+   "user": "gohst_2013",
+   "comm": "de",
+   "x": -79.0,
+   "z": -31.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 1,
+   "floors": 2,
+   "beam": 1,
+   "wall": 0,
+   "live": "ig"
+  },
+  {
+   "id": 114,
+   "user": "lena_15_2026",
+   "comm": "at",
+   "x": 42.0,
+   "z": -31.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 2,
+   "floors": 2,
+   "beam": 2,
+   "wall": 0,
+   "live": "ig"
+  },
+  {
+   "id": 115,
+   "user": "gschwandnerjakob",
+   "comm": "de",
+   "x": -86.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 1,
+   "floors": 2,
+   "beam": 2,
+   "wall": 1,
+   "live": "ig"
   }
  ],
  "sectors": {
@@ -1739,9 +1809,9 @@
   "se": 1.6667
  },
  "meta": {
-  "houses": 110,
+  "houses": 115,
   "goal": 250,
-  "wall": 86.49,
+  "wall": 91.02,
   "next_ep": 5
  }
 }
