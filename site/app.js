@@ -10,6 +10,7 @@ import { makeBot, makeDog, poseActor } from './lib/residents.js';
 const $ = id => document.getElementById(id);
 const lbar = $('lbar'); const prog = p => { lbar.style.width = Math.round(p * 100) + '%'; };
 const DATA_URL = 'data/kiez.json';
+const FILM = new URL(location.href).searchParams.get('film'); // video mode: tools/render_site.mjs drives window.renderAt(t)
 
 await document.fonts.load("800 64px 'Cairo'").catch(() => {});
 let data = await (await fetch(DATA_URL + '?v=' + Date.now())).json();
@@ -18,7 +19,7 @@ const COMM = Object.fromEntries(data.communities.map(c => [c.key, c]));
 
 // ---------- renderer / scene ----------
 const canvas = $('c');
-const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: !!FILM });
 renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
@@ -259,34 +260,38 @@ async function poll() {
     if (fresh.length) toast(fresh.length === 1 ? `Neues Haus: @${fresh[0].user} 🏠` : `${fresh.length} neue Häuser! 🏠`);
   } catch (e) {}
 }
-setInterval(poll, 60000);
+if (!FILM) setInterval(poll, 60000);
 
 // ---------- loop ----------
 function resize() { renderer.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); }
 addEventListener('resize', resize); resize();
 const clock = new THREE.Clock(), tmp = new THREE.Vector3();
 const ease = u => u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
-function frame() {
-  const t = clock.getElapsedTime(), now = performance.now();
-  if (fly) { const u = Math.min(1, (now - fly.s) / fly.dur), k = ease(u); camera.position.lerpVectors(fly.p0, fly.p1, k); controls.target.lerpVectors(fly.t0, fly.t1, k); if (u >= 1) fly = null; }
-  controls.update();
+function tick(t, now) {
   // name tags: only near ones (thousands of houses later), the selected one always
   for (const h of houses.values()) {
     const d = tmp.set(h.c.x, h.H, h.c.z).distanceTo(camera.position);
     h.lab.visible = h === selected || d < 70;
-    if (h.born > 0) { const u = Math.min(1, (now - h.born) / 900), s = u < 1 ? 1 - Math.pow(1 - u, 3) * Math.cos(u * 9) : 1; h.root.scale.set(1, Math.max(0.01, s), 1); if (u >= 1) h.born = -1; }
+    if (h.born > 0) { const u = Math.min(1, Math.max(0, (now - h.born) / 900)), s = u < 1 ? 1 - Math.pow(1 - u, 3) * Math.cos(u * 9) : 1; h.root.scale.set(1, Math.max(0.01, s), 1); h.lab.visible = h.lab.visible && u > 0.6; if (u >= 1) h.born = -1; }
   }
   if (selected) { const b = Math.sin(t * 3); arrow.position.set(selected.c.x, selected.H + 2.6 + b * 0.3, selected.c.z); arrow.rotation.y = t; ring.material.opacity = 0.6 + 0.3 * Math.sin(t * 4); }
   for (const a of actors) poseActor(a.o, a.A, t % 9, a.ph);
   sun.position.set(controls.target.x - 40, 60, controls.target.z + 30); sun.target.position.copy(controls.target);
   renderer.render(scene, camera);
+}
+function frame() {
+  const now = performance.now();
+  if (fly) { const u = Math.min(1, (now - fly.s) / fly.dur), k = ease(u); camera.position.lerpVectors(fly.p0, fly.p1, k); controls.target.lerpVectors(fly.t0, fly.t1, k); if (u >= 1) fly = null; }
+  controls.update();
+  tick(clock.getElapsedTime(), now);
   requestAnimationFrame(frame);
 }
 prog(1);
-requestAnimationFrame(frame);
-setTimeout(() => { $('load').style.opacity = 0; setTimeout(() => $('load').remove(), 500); }, 250);
+if (FILM) $('load').remove();
+else { requestAnimationFrame(frame); setTimeout(() => { $('load').style.opacity = 0; setTimeout(() => $('load').remove(), 500); }, 250); }
 
 // deep link: ?haus=name
 const want = new URL(location.href).searchParams.get('haus');
-if (want) setTimeout(() => { const u = norm(want); if (houses.has(u)) select(u); else { toast(`@${u} hat noch kein Haus.`); } }, 700);
-window.__kiez = { houses, select, data: () => data };
+if (want && !FILM) setTimeout(() => { const u = norm(want); if (houses.has(u)) select(u); else { toast(`@${u} hat noch kein Haus.`); } }, 700);
+window.__kiez = { houses, select, deselect, data: () => data, tick, camera, controls, addHouse, rankRows, COMM, THREE, ease, ring, arrow };
+if (FILM) await import(`/film/${FILM}.js`);
