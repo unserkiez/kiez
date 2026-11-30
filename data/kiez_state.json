@@ -1265,6 +1265,48 @@
    "floors": 2,
    "beam": 1,
    "wall": 0
+  },
+  {
+   "id": 79,
+   "user": "abduledits",
+   "comm": "tr",
+   "x": 31.0,
+   "z": 13.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 1,
+   "floors": 1,
+   "beam": 1,
+   "wall": 0,
+   "live": "yt"
+  },
+  {
+   "id": 80,
+   "user": "kaybochert9330",
+   "comm": "de",
+   "x": -68.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 1,
+   "floors": 1,
+   "beam": 0,
+   "wall": 2,
+   "live": "yt"
+  },
+  {
+   "id": 81,
+   "user": "online-confetti",
+   "comm": "de",
+   "x": -68.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 0,
+   "floors": 1,
+   "beam": 1,
+   "wall": 0,
+   "live": "yt"
   }
  ],
  "sectors": {
@@ -1291,8 +1333,9 @@
   "se": 1.6667
  },
  "meta": {
-  "houses": 78,
+  "houses": 81,
   "goal": 100,
-  "wall": 73.35
+  "wall": 74.23,
+  "next_ep": 5
  }
 }
