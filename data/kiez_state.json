@@ -2293,7 +2293,8 @@
     "label": "Großer Wunsch",
     "never": false,
     "at": "2026-12-01T06:00:14+0000"
-   }
+   },
+   "stones": 1
   },
   {
    "id": 126,
@@ -2525,6 +2526,206 @@
     "never": true,
     "at": "2026-12-01T12:42:34+0000"
    }
+  },
+  {
+   "id": 139,
+   "user": "phil_iflan",
+   "comm": "de",
+   "x": -97.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 0,
+   "floors": 1,
+   "beam": 1,
+   "wall": 2,
+   "live": "ig"
+  },
+  {
+   "id": 140,
+   "user": "mbtrac16000",
+   "comm": "de",
+   "x": -97.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 2,
+   "floors": 1,
+   "beam": 0,
+   "wall": 2,
+   "live": "ig",
+   "wish": {
+    "text": "Karlskron Deutschland hätte gerne ne Mega Villa und nen Koe…",
+    "cost": 0,
+    "label": "Diesen Wunsch bauen wir nicht",
+    "never": true,
+    "at": "2026-12-01T13:05:29+0000"
+   }
+  },
+  {
+   "id": 141,
+   "user": "mx_prvt0407",
+   "comm": "de",
+   "x": -97.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 2,
+   "floors": 1,
+   "beam": 0,
+   "wall": 2,
+   "live": "ig",
+   "asked": [
+    "mx_stmtz183"
+   ],
+   "invited_by": "mx_stmtz183"
+  },
+  {
+   "id": 142,
+   "user": "zabiniv",
+   "comm": "at",
+   "x": 46.0,
+   "z": -35.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 2,
+   "floors": 1,
+   "beam": 1,
+   "wall": 0,
+   "live": "ig",
+   "wish": {
+    "text": "Einen Bauernhof mit einem schwarzen araba",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-01T13:25:06+0000"
+   }
+  },
+  {
+   "id": 143,
+   "user": "leonkegreis",
+   "comm": "de",
+   "x": -97.0,
+   "z": -20.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 0,
+   "floors": 1,
+   "beam": 2,
+   "wall": 2,
+   "live": "ig"
+  },
+  {
+   "id": 144,
+   "user": "ruba",
+   "comm": "sy",
+   "x": -13.0,
+   "z": -20.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 0,
+   "floors": 1,
+   "beam": 0,
+   "wall": 2,
+   "live": "yt"
+  },
+  {
+   "id": 145,
+   "user": "mimisnowcody",
+   "comm": "de",
+   "x": -90.0,
+   "z": -42.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 1,
+   "floors": 2,
+   "beam": 2,
+   "wall": 2,
+   "live": "yt"
+  },
+  {
+   "id": 146,
+   "user": "obi07112",
+   "comm": "de",
+   "x": -97.0,
+   "z": -24.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 0,
+   "floors": 2,
+   "beam": 1,
+   "wall": 1,
+   "live": "ig",
+   "wish": {
+    "text": "Will in einer Villa mit Freizeitparks und Schwimbädern und…",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-01T14:24:45+0000"
+   }
+  },
+  {
+   "id": 147,
+   "user": "olebs2616",
+   "comm": "de",
+   "x": -101.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 1,
+   "floors": 1,
+   "beam": 2,
+   "wall": 0,
+   "live": "ig"
+  },
+  {
+   "id": 148,
+   "user": "theo22778",
+   "comm": "de",
+   "x": -101.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 0,
+   "floors": 2,
+   "beam": 2,
+   "wall": 2,
+   "live": "ig",
+   "wish": {
+    "text": "Königsegg jesko",
+    "cost": 0,
+    "label": "Diesen Wunsch bauen wir nicht",
+    "never": true,
+    "at": "2026-12-01T14:35:50+0000"
+   }
+  },
+  {
+   "id": 149,
+   "user": "ramonaneeser2293",
+   "comm": "ch",
+   "x": 13.0,
+   "z": 53.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 1,
+   "floors": 2,
+   "beam": 0,
+   "wall": 2,
+   "live": "yt"
+  },
+  {
+   "id": 150,
+   "user": "sebastiank_38",
+   "comm": "at",
+   "x": 42.0,
+   "z": -42.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 3,
+   "floors": 2,
+   "beam": 0,
+   "wall": 0,
+   "live": "ig"
   }
  ],
  "sectors": {
@@ -2551,9 +2752,9 @@
   "se": 1.6667
  },
  "meta": {
-  "houses": 138,
+  "houses": 150,
   "goal": 250,
-  "wall": 101.57,
+  "wall": 106.4,
   "next_ep": 5,
   "wish_cutoff": "2026-11-30T21:00:00+0000"
  }
