@@ -285,11 +285,11 @@
     }
    ],
    "wish": {
-    "text": "Krieg ich eine pinke villa mit ein pinkees bmw",
+    "text": "Krieg ich eine villa",
     "cost": 5,
     "label": "Mega-Wunsch",
     "never": false,
-    "at": "2026-11-30T22:41:35+0000"
+    "at": "2026-12-01T20:00:57+0000"
    }
   },
   {
@@ -2078,11 +2078,11 @@
    "wall": 0,
    "live": "ig",
    "wish": {
-    "text": "Hätte so gerne eine 2 Katze ihre Namen sin Luna und Leo🙏🏻🙏🏻…",
+    "text": "Hätte so gerne 2 Katzen ihre Namen sind Luna und Leo",
     "cost": 1,
     "label": "Kleiner Wunsch",
     "never": false,
-    "at": "2026-11-30T20:44:03+0000"
+    "at": "2026-12-01T20:23:01+0000"
    }
   },
   {
@@ -2627,7 +2627,14 @@
    "floors": 1,
    "beam": 0,
    "wall": 2,
-   "live": "yt"
+   "live": "yt",
+   "wish": {
+    "text": "Hätte gerne eine Villa mit einer Maserati Auto",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-01T20:04:13Z"
+   }
   },
   {
    "id": 145,
@@ -2887,6 +2894,41 @@
    "beam": 2,
    "wall": 0,
    "live": "ig"
+  },
+  {
+   "id": 161,
+   "user": "dominic23160",
+   "comm": "at",
+   "x": 53.0,
+   "z": -35.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 1,
+   "floors": 1,
+   "beam": 0,
+   "wall": 1,
+   "live": "ig",
+   "wish": {
+    "text": "Bmw E36. Eck haus",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-01T19:15:42+0000"
+   }
+  },
+  {
+   "id": 162,
+   "user": "radiofreundinsta",
+   "comm": "de",
+   "x": -97.0,
+   "z": -42.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 3,
+   "floors": 1,
+   "beam": 2,
+   "wall": 2,
+   "live": "ig"
   }
  ],
  "sectors": {
@@ -2913,9 +2955,9 @@
   "se": 1.6667
  },
  "meta": {
-  "houses": 160,
+  "houses": 162,
   "goal": 250,
-  "wall": 110.65,
+  "wall": 110.7,
   "next_ep": 5,
   "wish_cutoff": "2026-11-30T21:00:00+0000"
  }
