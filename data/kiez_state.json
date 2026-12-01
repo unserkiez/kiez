@@ -2203,6 +2203,125 @@
     "never": false,
     "at": "2026-12-01T04:37:10+0000"
    }
+  },
+  {
+   "id": 122,
+   "user": "jamirosubi",
+   "comm": "ch",
+   "x": 13.0,
+   "z": 46.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 0,
+   "floors": 1,
+   "beam": 1,
+   "wall": 0,
+   "live": "ig"
+  },
+  {
+   "id": 123,
+   "user": "nico_kx85",
+   "comm": "de",
+   "x": -86.0,
+   "z": -24.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 3,
+   "floors": 1,
+   "beam": 1,
+   "wall": 1,
+   "live": "ig",
+   "wish": {
+    "text": "Einen Audi r8 V10",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-01T05:53:15+0000"
+   }
+  },
+  {
+   "id": 124,
+   "user": "20jolina12",
+   "comm": "de",
+   "x": -90.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 3,
+   "floors": 1,
+   "beam": 0,
+   "wall": 1,
+   "live": "ig",
+   "wish": {
+    "text": "Jolina und würde einen fendt traktor nehmen",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-01T05:53:23+0000"
+   }
+  },
+  {
+   "id": 125,
+   "user": "mx_stmtz183",
+   "comm": "de",
+   "x": -90.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 2,
+   "floors": 2,
+   "beam": 2,
+   "wall": 1,
+   "live": "ig",
+   "wish": {
+    "text": "Wohne in Deutschland, ganz genau in Memmingen ! Ich wünsche…",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-01T06:00:14+0000"
+   }
+  },
+  {
+   "id": 126,
+   "user": "niko24094",
+   "comm": "hr",
+   "x": -24.0,
+   "z": -20.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 2,
+   "floors": 1,
+   "beam": 2,
+   "wall": 0,
+   "live": "ig",
+   "wish": {
+    "text": "Will ein lambo zagreb",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-01T06:16:33+0000"
+   }
+  },
+  {
+   "id": 127,
+   "user": "moritz40740",
+   "comm": "at",
+   "x": 42.0,
+   "z": -35.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 0,
+   "floors": 1,
+   "beam": 1,
+   "wall": 1,
+   "live": "ig",
+   "wish": {
+    "text": "Bitte Villa und ein Porsche Gt3",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-01T06:23:30+0000"
+   }
   }
  ],
  "sectors": {
@@ -2229,9 +2348,9 @@
   "se": 1.6667
  },
  "meta": {
-  "houses": 121,
+  "houses": 127,
   "goal": 250,
-  "wall": 93.29,
+  "wall": 95.45,
   "next_ep": 5,
   "wish_cutoff": "2026-11-30T21:00:00+0000"
  }
