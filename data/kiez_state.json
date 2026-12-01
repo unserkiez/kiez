@@ -2168,6 +2168,41 @@
     "never": false,
     "at": "2026-11-30T23:01:20+0000"
    }
+  },
+  {
+   "id": 120,
+   "user": "xkingx3388",
+   "comm": "at",
+   "x": 35.0,
+   "z": -42.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 1,
+   "floors": 1,
+   "beam": 2,
+   "wall": 0,
+   "live": "ig"
+  },
+  {
+   "id": 121,
+   "user": "moritzdriesslein",
+   "comm": "de",
+   "x": -86.0,
+   "z": -20.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 0,
+   "floors": 1,
+   "beam": 2,
+   "wall": 1,
+   "live": "ig",
+   "wish": {
+    "text": "Möchte Bundeskanzleramt sein und das größte Haus mit Limous…",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-01T04:37:10+0000"
+   }
   }
  ],
  "sectors": {
@@ -2194,9 +2229,9 @@
   "se": 1.6667
  },
  "meta": {
-  "houses": 119,
+  "houses": 121,
   "goal": 250,
-  "wall": 91.98,
+  "wall": 93.29,
   "next_ep": 5,
   "wish_cutoff": "2026-11-30T21:00:00+0000"
  }
