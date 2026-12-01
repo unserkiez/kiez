@@ -606,7 +606,14 @@
     }
    ],
    "level": 3,
-   "upgraded_ep": 4
+   "upgraded_ep": 4,
+   "wish": {
+    "text": "Darf ich bitte ein laden führen",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-01T12:45:32+0000"
+   }
   },
   {
    "id": 34,
@@ -762,7 +769,14 @@
      "de": "Ein Haus in Bayern",
      "card": "Servus, Bayern!"
     }
-   ]
+   ],
+   "wish": {
+    "text": "Bekomme ich bitte einen Bauernhof mit Kühen Schweinen Hühne…",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-01T12:26:39+0000"
+   }
   },
   {
    "id": 43,
@@ -2371,6 +2385,146 @@
     "never": false,
     "at": "2026-12-01T09:55:47+0000"
    }
+  },
+  {
+   "id": 131,
+   "user": "marcelpospirski",
+   "comm": "de",
+   "x": -86.0,
+   "z": -31.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 3,
+   "floors": 1,
+   "beam": 0,
+   "wall": 2,
+   "live": "ig"
+  },
+  {
+   "id": 132,
+   "user": "emma.23156",
+   "comm": "de",
+   "x": -90.0,
+   "z": -20.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 1,
+   "floors": 1,
+   "beam": 1,
+   "wall": 0,
+   "live": "ig"
+  },
+  {
+   "id": 133,
+   "user": "857.je",
+   "comm": "de",
+   "x": -86.0,
+   "z": -35.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 2,
+   "floors": 1,
+   "beam": 0,
+   "wall": 2,
+   "live": "ig",
+   "wish": {
+    "text": "Ein Motorrad",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-01T11:48:26+0000"
+   }
+  },
+  {
+   "id": 134,
+   "user": "car_felix12",
+   "comm": "de",
+   "x": -90.0,
+   "z": -24.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 3,
+   "floors": 1,
+   "beam": 0,
+   "wall": 1,
+   "live": "ig",
+   "wish": {
+    "text": "Hätte gerne ein Nissan Skyline GTR R34 von Fast and Furious…",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-01T12:16:46+0000"
+   }
+  },
+  {
+   "id": 135,
+   "user": "flotschi660",
+   "comm": "at",
+   "x": 46.0,
+   "z": -31.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 3,
+   "floors": 1,
+   "beam": 1,
+   "wall": 1,
+   "live": "ig"
+  },
+  {
+   "id": 136,
+   "user": "squirrel.251777",
+   "comm": "pl",
+   "x": 20.0,
+   "z": 13.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 3,
+   "floors": 2,
+   "beam": 0,
+   "wall": 0,
+   "live": "ig",
+   "wish": {
+    "text": "Kann ich eie 8x8 g klasse",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-01T12:26:17+0000"
+   }
+  },
+  {
+   "id": 137,
+   "user": "maylaschenk",
+   "comm": "de",
+   "x": -90.0,
+   "z": -31.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 1,
+   "floors": 1,
+   "beam": 0,
+   "wall": 1,
+   "live": "yt"
+  },
+  {
+   "id": 138,
+   "user": "a_e_187",
+   "comm": "de",
+   "x": -90.0,
+   "z": -35.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 3,
+   "floors": 1,
+   "beam": 0,
+   "wall": 2,
+   "live": "ig",
+   "wish": {
+    "text": "Präsident",
+    "cost": 0,
+    "label": "Diesen Wunsch bauen wir nicht",
+    "never": true,
+    "at": "2026-12-01T12:42:34+0000"
+   }
   }
  ],
  "sectors": {
@@ -2397,9 +2551,9 @@
   "se": 1.6667
  },
  "meta": {
-  "houses": 130,
+  "houses": 138,
   "goal": 250,
-  "wall": 95.93,
+  "wall": 101.57,
   "next_ep": 5,
   "wish_cutoff": "2026-11-30T21:00:00+0000"
  }
