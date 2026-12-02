@@ -3027,6 +3027,66 @@
    "beam": 2,
    "wall": 0,
    "live": "tt"
+  },
+  {
+   "id": 168,
+   "user": "tim_pdm480",
+   "comm": "pl",
+   "x": 24.0,
+   "z": 13.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 2,
+   "floors": 1,
+   "beam": 1,
+   "wall": 1,
+   "live": "ig",
+   "wish": {
+    "text": "Blauer bmw m4 und eine große villa",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-02T05:44:32+0000"
+   }
+  },
+  {
+   "id": 169,
+   "user": "joko67788",
+   "comm": "de",
+   "x": -108.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 2,
+   "floors": 2,
+   "beam": 1,
+   "wall": 1,
+   "live": "ig",
+   "wish": {
+    "text": "Eine fette Villa mit einem Pool und ein Bugatti",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-02T06:24:08+0000"
+   }
+  },
+  {
+   "id": 170,
+   "user": "bennixfn",
+   "comm": "de",
+   "x": -101.0,
+   "z": -42.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 1,
+   "floors": 1,
+   "beam": 1,
+   "wall": 1,
+   "live": "ig",
+   "asked": [
+    "deutschland",
+    "paulo8xy"
+   ]
   }
  ],
  "sectors": {
@@ -3053,9 +3113,9 @@
   "se": 1.6667
  },
  "meta": {
-  "houses": 167,
+  "houses": 170,
   "goal": 250,
-  "wall": 113.37,
+  "wall": 114.38,
   "next_ep": 5,
   "wish_cutoff": "2026-11-30T21:00:00+0000"
  }
