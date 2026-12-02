@@ -3107,11 +3107,11 @@
    "wall": 0,
    "live": "yt",
    "wish": {
-    "text": "Bitte Präsident oder lada",
-    "cost": 0,
-    "label": "Diesen Wunsch bauen wir nicht",
-    "never": true,
-    "at": "2026-12-02T12:15:39Z"
+    "text": "Auto Werkstatt",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-02T16:53:41Z"
    }
   },
   {
@@ -3147,6 +3147,48 @@
    "floors": 1,
    "beam": 0,
    "wall": 0,
+   "live": "ig",
+   "wish": {
+    "text": "Darf ich die grösste schweiz flagge",
+    "cost": 2,
+    "label": "Mittlerer Wunsch",
+    "never": false,
+    "at": "2026-12-02T17:50:16+0000"
+   }
+  },
+  {
+   "id": 174,
+   "user": "tsf4613",
+   "comm": "at",
+   "x": 57.0,
+   "z": -31.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 1,
+   "floors": 1,
+   "beam": 1,
+   "wall": 2,
+   "live": "ig",
+   "wish": {
+    "text": "Will ein Lagerhaus mit einem vollen Auto und voller Einrich…",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-02T16:16:28+0000"
+   }
+  },
+  {
+   "id": 175,
+   "user": "bonisage123",
+   "comm": "at",
+   "x": 46.0,
+   "z": -46.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 1,
+   "floors": 1,
+   "beam": 0,
+   "wall": 1,
    "live": "ig"
   }
  ],
@@ -3174,7 +3216,7 @@
   "se": 1.6667
  },
  "meta": {
-  "houses": 173,
+  "houses": 175,
   "goal": 250,
   "wall": 114.84,
   "next_ep": 5,
