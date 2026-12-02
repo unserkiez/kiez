@@ -2950,6 +2950,83 @@
     "never": false,
     "at": "2026-12-02T04:48:00+0000"
    }
+  },
+  {
+   "id": 164,
+   "user": "gabrielgala7",
+   "comm": "de",
+   "x": -97.0,
+   "z": -46.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 2,
+   "floors": 2,
+   "beam": 0,
+   "wall": 2,
+   "live": "tt",
+   "wish": {
+    "text": "M5 CS",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-11-30T17:12:00+0000"
+   }
+  },
+  {
+   "id": 165,
+   "user": "maximusyt1313",
+   "comm": "de",
+   "x": -108.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 2,
+   "floors": 2,
+   "beam": 0,
+   "wall": 2,
+   "live": "tt",
+   "wish": {
+    "text": "BMW 740D",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-11-30T17:33:00+0000"
+   }
+  },
+  {
+   "id": 166,
+   "user": "asina.gross",
+   "comm": "ch",
+   "x": 20.0,
+   "z": 53.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 3,
+   "floors": 2,
+   "beam": 2,
+   "wall": 0,
+   "live": "tt",
+   "wish": {
+    "text": "Hätte gerne einen riesen dürüm und einen bmw e60 mit 2step…",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-11-30T17:46:00+0000"
+   }
+  },
+  {
+   "id": 167,
+   "user": "hanopeng334",
+   "comm": "de",
+   "x": -108.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 0,
+   "floors": 1,
+   "beam": 2,
+   "wall": 0,
+   "live": "tt"
   }
  ],
  "sectors": {
@@ -2976,9 +3053,9 @@
   "se": 1.6667
  },
  "meta": {
-  "houses": 163,
+  "houses": 167,
   "goal": 250,
-  "wall": 111.89,
+  "wall": 113.37,
   "next_ep": 5,
   "wish_cutoff": "2026-11-30T21:00:00+0000"
  }
