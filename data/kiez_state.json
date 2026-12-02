@@ -28,7 +28,8 @@
       }
      ]
     }
-   ]
+   ],
+   "stones": 1
   },
   {
    "id": 2,
@@ -3190,6 +3191,38 @@
    "beam": 0,
    "wall": 1,
    "live": "ig"
+  },
+  {
+   "id": 176,
+   "user": "glockenzuege",
+   "comm": "at",
+   "x": 57.0,
+   "z": -35.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 3,
+   "floors": 1,
+   "beam": 2,
+   "wall": 0,
+   "live": "ig"
+  },
+  {
+   "id": 177,
+   "user": "frenchie_mo_",
+   "comm": "de",
+   "x": -108.0,
+   "z": -24.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 2,
+   "floors": 2,
+   "beam": 1,
+   "wall": 2,
+   "live": "ig",
+   "asked": [
+    "clemens_muc_"
+   ],
+   "invited_by": "clemens_muc_"
   }
  ],
  "sectors": {
@@ -3216,9 +3249,9 @@
   "se": 1.6667
  },
  "meta": {
-  "houses": 175,
+  "houses": 177,
   "goal": 250,
-  "wall": 114.84,
+  "wall": 115.63,
   "next_ep": 5,
   "wish_cutoff": "2026-11-30T21:00:00+0000"
  }
