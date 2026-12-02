@@ -10,7 +10,7 @@ then rebuilds site/data/kiez.json. What is actually BUILT stays manual (human-ch
 TikTok has no free comment API with usernames: it is merged by hand in the episode run.
 Exit code 0 always; prints "changed" when the state changed (the workflow commits only then).
 """
-import json, os, subprocess, sys, tempfile
+import json, os, re, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
@@ -58,7 +58,12 @@ def main():
             continue
         k = community_of(c.get("text", ""))
         if not k:
-            continue
+            # Kurz58 promise: every commenter gets a house. No (known) country -> the International district,
+            # except a bare vote ("Paulo", "B") or a reply that only tags someone: that is no wish to live here.
+            t = re.sub(r"[^\w@ ]", "", c.get("text", "")).strip()
+            if len(t) < 3 or re.fullmatch(r"(?i)(paulo|pulo|felix|clemens|[abc])", t) or re.fullmatch(r"(@\S+\s*)+", t):
+                continue
+            k = "ww"
         rec = place_house(st, u, k, ep, plots, taken)
         rec["live"] = c.get("src", "")
         known.add(u); added.append(rec)

@@ -41,6 +41,9 @@ COMMUNITIES = {
     "hr": ("Kroatisch", "#1e88e5", "🇭🇷", ["kroat", "hrvat", "croat"]),
     "ro": ("Rumänisch", "#f9a825", "🇷🇴", ["rumän", "ruman", "român", "romania"]),
     "se": ("Schwedisch", "#0277bd", "🇸🇪", ["schwed", "swed", "sverige", "svensk"]),
+    # added for Kurz58 (2026-12-02): everyone from a country without its own district, or who named no country,
+    # still gets a house (promise of Kurz58). Only set by hand ("comm": "ww"), never matched from words.
+    "ww": ("International", "#26c6da", "", []),
 }
 
 
@@ -49,7 +52,8 @@ SECTOR_OF = {k: [0, 7, 2, 9, 4, 11, 1, 8, 3, 10, 5, 12, 6][i] for i, k in enumer
 SECTOR_OF.update({"ba": 13.0, "al": 13.3333, "lu": 13.6667})
 SECTOR_OF.update({"ch": 9.5, "it": 11.5})
 SECTOR_OF.update({"hr": 1.3333, "se": 1.6667, "ro": 3.5})
-WIDTH_OF = {"ba": 1 / 3, "al": 1 / 3, "lu": 1 / 3, "af": 0.5, "ch": 0.5, "ma": 0.5, "it": 0.5, "iq": 1 / 3, "hr": 1 / 3, "se": 1 / 3, "ua": 0.5, "ro": 0.5}  # a wedge is 1 unless split
+SECTOR_OF.update({"ww": 12.5})  # the free half of the Iranian wedge
+WIDTH_OF = {"ba": 1 / 3, "al": 1 / 3, "lu": 1 / 3, "af": 0.5, "ch": 0.5, "ma": 0.5, "it": 0.5, "iq": 1 / 3, "hr": 1 / 3, "se": 1 / 3, "ua": 0.5, "ro": 0.5, "ir": 0.5, "ww": 0.5}  # a wedge is 1 unless split
 
 
 def community_of(text):
