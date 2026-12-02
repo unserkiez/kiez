@@ -2929,6 +2929,27 @@
    "beam": 2,
    "wall": 2,
    "live": "ig"
+  },
+  {
+   "id": 163,
+   "user": "leo_lac2015",
+   "comm": "de",
+   "x": -101.0,
+   "z": -35.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 1,
+   "floors": 1,
+   "beam": 1,
+   "wall": 1,
+   "live": "ig",
+   "wish": {
+    "text": "Darf ich eine Villa mit Lambo haben ich komme aus Deutschla…",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-02T04:48:00+0000"
+   }
   }
  ],
  "sectors": {
@@ -2955,9 +2976,9 @@
   "se": 1.6667
  },
  "meta": {
-  "houses": 162,
+  "houses": 163,
   "goal": 250,
-  "wall": 110.7,
+  "wall": 111.89,
   "next_ep": 5,
   "wish_cutoff": "2026-11-30T21:00:00+0000"
  }
