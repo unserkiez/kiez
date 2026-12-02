@@ -771,11 +771,11 @@
     }
    ],
    "wish": {
-    "text": "Bekomme ich bitte einen Bauernhof mit Kühen Schweinen Hühne…",
-    "cost": 5,
-    "label": "Mega-Wunsch",
+    "text": "Bekomme ich einen Traktor neben mein Haus",
+    "cost": 3,
+    "label": "Großer Wunsch",
     "never": false,
-    "at": "2026-12-01T12:26:39+0000"
+    "at": "2026-12-02T13:01:59+0000"
    }
   },
   {
@@ -1469,11 +1469,11 @@
    "wall": 2,
    "live": "ig",
    "wish": {
-    "text": "Ferrari F40 und Euro fighter",
-    "cost": 3,
-    "label": "Großer Wunsch",
+    "text": "Kann ich ein Flugzeug mit Flugplatz",
+    "cost": 5,
+    "label": "Mega-Wunsch",
     "never": false,
-    "at": "2026-12-01T21:04:42+0000"
+    "at": "2026-12-02T12:30:00+0000"
    }
   },
   {
@@ -1614,7 +1614,8 @@
     "label": "Großer Wunsch",
     "never": false,
     "at": "2026-11-30T16:58:19+0000"
-   }
+   },
+   "stones": 1
   },
   {
    "id": 92,
@@ -2774,7 +2775,11 @@
    "floors": 1,
    "beam": 2,
    "wall": 1,
-   "live": "ig"
+   "live": "ig",
+   "asked": [
+    "lorenz.wieser28"
+   ],
+   "invited_by": "lorenz.wieser28"
   },
   {
    "id": 154,
@@ -3087,6 +3092,27 @@
     "deutschland",
     "paulo8xy"
    ]
+  },
+  {
+   "id": 171,
+   "user": "krausdomenik6549",
+   "comm": "ru",
+   "x": 24.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 3,
+   "floors": 1,
+   "beam": 2,
+   "wall": 0,
+   "live": "yt",
+   "wish": {
+    "text": "Bitte Präsident oder lada",
+    "cost": 0,
+    "label": "Diesen Wunsch bauen wir nicht",
+    "never": true,
+    "at": "2026-12-02T12:15:39Z"
+   }
   }
  ],
  "sectors": {
@@ -3113,7 +3139,7 @@
   "se": 1.6667
  },
  "meta": {
-  "houses": 170,
+  "houses": 171,
   "goal": 250,
   "wall": 114.38,
   "next_ep": 5,
