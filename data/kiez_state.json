@@ -3326,7 +3326,14 @@
    "roof": 2,
    "floors": 1,
    "beam": 2,
-   "wall": 2
+   "wall": 2,
+   "wish": {
+    "text": "Dürft ich einen Pferdestall mit Pferden haben ? Bitti",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-11-30T16:44:56+0000"
+   }
   },
   {
    "id": 186,
@@ -3339,7 +3346,14 @@
    "roof": 3,
    "floors": 1,
    "beam": 1,
-   "wall": 2
+   "wall": 2,
+   "wish": {
+    "text": "Bat-Höle mit Bat-Mobil",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-11-30T16:45:49+0000"
+   }
   },
   {
    "id": 187,
@@ -3352,7 +3366,14 @@
    "roof": 1,
    "floors": 1,
    "beam": 2,
-   "wall": 0
+   "wall": 0,
+   "wish": {
+    "text": "Nürnberg : Ich will ein Kabienenroller Flow",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-11-30T16:47:34+0000"
+   }
   },
   {
    "id": 188,
@@ -3365,7 +3386,14 @@
    "roof": 2,
    "floors": 2,
    "beam": 0,
-   "wall": 0
+   "wall": 0,
+   "wish": {
+    "text": "München eine Freundin",
+    "cost": 0,
+    "label": "Diesen Wunsch bauen wir nicht",
+    "never": true,
+    "at": "2026-11-30T16:48:42+0000"
+   }
   },
   {
    "id": 189,
@@ -3378,7 +3406,14 @@
    "roof": 0,
    "floors": 1,
    "beam": 2,
-   "wall": 1
+   "wall": 1,
+   "wish": {
+    "text": "Bitte ein Auto mit besiktas Wappen euf ein Labo Revolte",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-11-30T16:55:38+0000"
+   }
   },
   {
    "id": 190,
@@ -3391,7 +3426,14 @@
    "roof": 3,
    "floors": 2,
    "beam": 1,
-   "wall": 1
+   "wall": 1,
+   "wish": {
+    "text": "Griechenland m3 E92",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-11-30T17:02:10+0000"
+   }
   },
   {
    "id": 191,
@@ -3404,7 +3446,14 @@
    "roof": 2,
    "floors": 1,
    "beam": 1,
-   "wall": 2
+   "wall": 2,
+   "wish": {
+    "text": "Ein moped und ein gratenhaus mit kleinem pool",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-11-30T17:17:03+0000"
+   }
   },
   {
    "id": 192,
@@ -3417,7 +3466,14 @@
    "roof": 3,
    "floors": 1,
    "beam": 2,
-   "wall": 0
+   "wall": 0,
+   "wish": {
+    "text": "Torgau die Titanic",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-11-30T17:31:22+0000"
+   }
   },
   {
    "id": 193,
@@ -3430,7 +3486,14 @@
    "roof": 0,
    "floors": 1,
    "beam": 0,
-   "wall": 2
+   "wall": 2,
+   "wish": {
+    "text": "Kan ich bitte eine garasche haben steht einem Haus und eine…",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-11-30T17:46:31+0000"
+   }
   },
   {
    "id": 194,
@@ -3443,7 +3506,14 @@
    "roof": 3,
    "floors": 1,
    "beam": 0,
-   "wall": 0
+   "wall": 0,
+   "wish": {
+    "text": "Darf ich ein Nissan silvia s14 in lila",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-11-30T17:52:30+0000"
+   }
   },
   {
    "id": 195,
@@ -3456,7 +3526,14 @@
    "roof": 2,
    "floors": 2,
    "beam": 0,
-   "wall": 1
+   "wall": 1,
+   "wish": {
+    "text": "Bergheim: John Deere",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-11-30T18:28:11+0000"
+   }
   },
   {
    "id": 196,
@@ -3469,7 +3546,14 @@
    "roof": 0,
    "floors": 1,
    "beam": 2,
-   "wall": 1
+   "wall": 1,
+   "wish": {
+    "text": "Allgäu: Polestar 1 Hero edition auf NFS Heat",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-11-30T18:30:52+0000"
+   }
   },
   {
    "id": 197,
@@ -3482,7 +3566,14 @@
    "roof": 0,
    "floors": 1,
    "beam": 0,
-   "wall": 1
+   "wall": 1,
+   "wish": {
+    "text": "Ein Bauernhaus mit einer Motocross bitte",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-11-30T18:35:24+0000"
+   }
   },
   {
    "id": 198,
@@ -3508,7 +3599,14 @@
    "roof": 1,
    "floors": 2,
    "beam": 1,
-   "wall": 2
+   "wall": 2,
+   "wish": {
+    "text": "Ein grosser hof",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-11-30T18:40:05+0000"
+   }
   },
   {
    "id": 200,
@@ -3521,7 +3619,14 @@
    "roof": 3,
    "floors": 1,
    "beam": 2,
-   "wall": 1
+   "wall": 1,
+   "wish": {
+    "text": "Tirol ,das gröste haus der welt 🙌🔥",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-11-30T18:41:24+0000"
+   }
   },
   {
    "id": 201,
@@ -3534,7 +3639,14 @@
    "roof": 2,
    "floors": 2,
    "beam": 0,
-   "wall": 2
+   "wall": 2,
+   "wish": {
+    "text": "Will eine eigene Schule 🏫",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-11-30T18:46:56+0000"
+   }
   },
   {
    "id": 202,
@@ -3547,7 +3659,14 @@
    "roof": 0,
    "floors": 1,
    "beam": 1,
-   "wall": 0
+   "wall": 0,
+   "wish": {
+    "text": "Lüneburg und ich würde gerne ein konigsegg und eine fette v…",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-11-30T18:51:58+0000"
+   }
   },
   {
    "id": 203,
@@ -3560,7 +3679,14 @@
    "roof": 1,
    "floors": 1,
    "beam": 1,
-   "wall": 2
+   "wall": 2,
+   "wish": {
+    "text": "Bitte ein Wolkenkratzer mit ein rolls royce auf dem dach",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-01T10:32:54+0000"
+   }
   },
   {
    "id": 204,
@@ -3573,7 +3699,14 @@
    "roof": 1,
    "floors": 2,
    "beam": 0,
-   "wall": 2
+   "wall": 2,
+   "wish": {
+    "text": "Mexico ein Lamborghini veneno und eine vila",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-11-30T19:21:20Z"
+   }
   },
   {
    "id": 205,
@@ -3586,7 +3719,14 @@
    "roof": 0,
    "floors": 1,
    "beam": 1,
-   "wall": 1
+   "wall": 1,
+   "wish": {
+    "text": "Skigebiet mit nem Porsche 911",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-11-30T19:22:24+0000"
+   }
   },
   {
    "id": 206,
@@ -3664,7 +3804,14 @@
    "roof": 1,
    "floors": 1,
    "beam": 2,
-   "wall": 1
+   "wall": 1,
+   "wish": {
+    "text": "Tokio möchte ein nissan",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-01T04:42:04+0000"
+   }
   },
   {
    "id": 212,
@@ -3703,7 +3850,14 @@
    "roof": 1,
    "floors": 1,
    "beam": 0,
-   "wall": 0
+   "wall": 0,
+   "wish": {
+    "text": "Würde einnen bauernhof mit 10 traktoren nehmen und andere m…",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-01T05:53:48+0000"
+   }
   },
   {
    "id": 215,
@@ -3716,7 +3870,14 @@
    "roof": 3,
    "floors": 1,
    "beam": 2,
-   "wall": 2
+   "wall": 2,
+   "wish": {
+    "text": "Vomp und bitte einen Königsegg",
+    "cost": 0,
+    "label": "Diesen Wunsch bauen wir nicht",
+    "never": true,
+    "at": "2026-12-01T06:04:35+0000"
+   }
   },
   {
    "id": 216,
@@ -3755,7 +3916,17 @@
    "roof": 3,
    "floors": 1,
    "beam": 2,
-   "wall": 0
+   "wall": 0,
+   "asked": [
+    "jydn.pr1v"
+   ],
+   "wish": {
+    "text": "Wann bekommen wir unser stadion",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-01T18:27:50+0000"
+   }
   },
   {
    "id": 219,
@@ -3794,7 +3965,14 @@
    "roof": 0,
    "floors": 2,
    "beam": 1,
-   "wall": 1
+   "wall": 1,
+   "wish": {
+    "text": "Hete gerne 1 pinkes haus mit garten und poll",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-01T12:09:47Z"
+   }
   },
   {
    "id": 222,
@@ -3807,7 +3985,14 @@
    "roof": 0,
    "floors": 1,
    "beam": 0,
-   "wall": 1
+   "wall": 1,
+   "wish": {
+    "text": "Kann ich bitte eine villa und ein privat jet",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-01T12:14:58+0000"
+   }
   },
   {
    "id": 223,
@@ -3846,7 +4031,14 @@
    "roof": 2,
    "floors": 2,
    "beam": 2,
-   "wall": 1
+   "wall": 1,
+   "wish": {
+    "text": "Frankreich eine feuerwehr wache 🔥",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-01T12:37:36+0000"
+   }
   },
   {
    "id": 226,
@@ -3898,7 +4090,14 @@
    "roof": 0,
    "floors": 2,
    "beam": 2,
-   "wall": 2
+   "wall": 2,
+   "wish": {
+    "text": "Denn niederlanden ich hätte gerne einen bmw m4 Competition…",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-01T14:15:04+0000"
+   }
   },
   {
    "id": 230,
@@ -3911,7 +4110,14 @@
    "roof": 1,
    "floors": 2,
    "beam": 2,
-   "wall": 2
+   "wall": 2,
+   "wish": {
+    "text": "Hockenheim und eine goldene g Klasse",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-01T15:02:39+0000"
+   }
   },
   {
    "id": 231,
@@ -3924,7 +4130,14 @@
    "roof": 0,
    "floors": 1,
    "beam": 0,
-   "wall": 1
+   "wall": 1,
+   "wish": {
+    "text": "Wann kommt der Bauernhof Mit Claas Traktor?",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-02T15:28:27+0000"
+   }
   },
   {
    "id": 232,
@@ -3937,7 +4150,14 @@
    "roof": 3,
    "floors": 1,
    "beam": 0,
-   "wall": 0
+   "wall": 0,
+   "wish": {
+    "text": "Bitte einen Bugatti Chiron und eine Villa mit Meerblick",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-01T15:49:54+0000"
+   }
   },
   {
    "id": 233,
@@ -3976,7 +4196,14 @@
    "roof": 0,
    "floors": 2,
    "beam": 0,
-   "wall": 0
+   "wall": 0,
+   "wish": {
+    "text": "Will eine willa mit F1 Team und Strecke und ich bin der sch…",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-01T18:39:11+0000"
+   }
   },
   {
    "id": 236,
@@ -3989,7 +4216,10 @@
    "roof": 0,
    "floors": 1,
    "beam": 2,
-   "wall": 2
+   "wall": 2,
+   "asked": [
+    "paulo8xv_"
+   ]
   },
   {
    "id": 237,
@@ -4015,7 +4245,14 @@
    "roof": 2,
    "floors": 2,
    "beam": 0,
-   "wall": 1
+   "wall": 1,
+   "wish": {
+    "text": "Saarbrücken. Eine große willer mit pul und hubschrauber lan…",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-02T07:15:08+0000"
+   }
   },
   {
    "id": 239,
@@ -4041,7 +4278,14 @@
    "roof": 0,
    "floors": 1,
    "beam": 0,
-   "wall": 1
+   "wall": 1,
+   "wish": {
+    "text": "Bau bitte das stadion weiter man braucht ja gebäude deswege…",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-02T15:26:23+0000"
+   }
   },
   {
    "id": 241,
@@ -4054,7 +4298,14 @@
    "roof": 3,
    "floors": 1,
    "beam": 0,
-   "wall": 0
+   "wall": 0,
+   "wish": {
+    "text": "Feuerwehr",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-02T12:49:25Z"
+   }
   },
   {
    "id": 242,
@@ -4067,7 +4318,14 @@
    "roof": 2,
    "floors": 1,
    "beam": 2,
-   "wall": 2
+   "wall": 2,
+   "wish": {
+    "text": "Will einen königseck jescko",
+    "cost": 0,
+    "label": "Diesen Wunsch bauen wir nicht",
+    "never": true,
+    "at": "2026-12-02T15:01:56+0000"
+   }
   },
   {
    "id": 243,
@@ -4106,7 +4364,14 @@
    "roof": 2,
    "floors": 2,
    "beam": 0,
-   "wall": 0
+   "wall": 0,
+   "wish": {
+    "text": "Kann ich auch eins mit Geilem Angelteich und Fischen und da…",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-02T16:33:01+0000"
+   }
   },
   {
    "id": 246,
@@ -4132,7 +4397,14 @@
    "roof": 2,
    "floors": 2,
    "beam": 0,
-   "wall": 2
+   "wall": 2,
+   "wish": {
+    "text": "Same traktor bitte",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-02T16:42:36+0000"
+   }
   },
   {
    "id": 248,
@@ -4158,7 +4430,14 @@
    "roof": 1,
    "floors": 2,
    "beam": 0,
-   "wall": 2
+   "wall": 2,
+   "wish": {
+    "text": "Will bitte ein wolkenkratzer, bin neuer Follower von dir 😉",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-02T17:36:18+0000"
+   }
   },
   {
    "id": 250,
