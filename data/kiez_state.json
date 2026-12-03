@@ -196,7 +196,14 @@
       }
      ]
     }
-   ]
+   ],
+   "wish": {
+    "text": "Wo bleibt die Präsidentenwahl?",
+    "cost": 0,
+    "label": "Diesen Wunsch bauen wir nicht",
+    "never": true,
+    "at": "2026-12-03T18:17:09+0000"
+   }
   },
   {
    "id": 10,
