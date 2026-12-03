@@ -3190,7 +3190,14 @@
    "floors": 1,
    "beam": 0,
    "wall": 1,
-   "live": "ig"
+   "live": "ig",
+   "wish": {
+    "text": "Mercedes brabus geklasse österreich haus nr 3333",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-02T22:07:00+0000"
+   }
   },
   {
    "id": 176,
@@ -4451,6 +4458,20 @@
    "floors": 1,
    "beam": 1,
    "wall": 2
+  },
+  {
+   "id": 251,
+   "user": "fyves501",
+   "comm": "ww",
+   "x": -108.0,
+   "z": 53.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 2,
+   "floors": 2,
+   "beam": 0,
+   "wall": 0,
+   "live": "ig"
   }
  ],
  "sectors": {
@@ -4478,7 +4499,7 @@
   "ww": 12.5
  },
  "meta": {
-  "houses": 250,
+  "houses": 251,
   "goal": 500,
   "wall": 125.67,
   "next_ep": 5,
