@@ -2950,11 +2950,11 @@
    "wall": 1,
    "live": "ig",
    "wish": {
-    "text": "Darf ich eine Villa mit Lambo haben ich komme aus Deutschla…",
-    "cost": 5,
-    "label": "Mega-Wunsch",
+    "text": "Kann ich jetzt bitte ein Lambo haben",
+    "cost": 3,
+    "label": "Großer Wunsch",
     "never": false,
-    "at": "2026-12-02T04:48:00+0000"
+    "at": "2026-12-03T05:19:40+0000"
    }
   },
   {
@@ -4472,6 +4472,118 @@
    "beam": 0,
    "wall": 0,
    "live": "ig"
+  },
+  {
+   "id": 252,
+   "user": "julian1232620",
+   "comm": "ww",
+   "x": -101.0,
+   "z": 68.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 3,
+   "floors": 2,
+   "beam": 2,
+   "wall": 0,
+   "live": "ig"
+  },
+  {
+   "id": 253,
+   "user": "maxehofmann",
+   "comm": "ww",
+   "x": -108.0,
+   "z": 57.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 1,
+   "floors": 1,
+   "beam": 2,
+   "wall": 1,
+   "live": "ig"
+  },
+  {
+   "id": 254,
+   "user": "hirse1509",
+   "comm": "ww",
+   "x": -97.0,
+   "z": 75.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 2,
+   "floors": 1,
+   "beam": 0,
+   "wall": 0,
+   "live": "ig"
+  },
+  {
+   "id": 255,
+   "user": "rdvan.4773kurt",
+   "comm": "ww",
+   "x": -108.0,
+   "z": 64.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 2,
+   "floors": 1,
+   "beam": 1,
+   "wall": 1,
+   "live": "ig"
+  },
+  {
+   "id": 256,
+   "user": "gutie_mini",
+   "comm": "ww",
+   "x": -112.0,
+   "z": 57.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 3,
+   "floors": 2,
+   "beam": 2,
+   "wall": 2,
+   "live": "ig"
+  },
+  {
+   "id": 257,
+   "user": "girohat",
+   "comm": "ww",
+   "x": -101.0,
+   "z": 75.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 2,
+   "floors": 2,
+   "beam": 2,
+   "wall": 2,
+   "live": "ig"
+  },
+  {
+   "id": 258,
+   "user": "damider2017",
+   "comm": "ww",
+   "x": -108.0,
+   "z": 68.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 1,
+   "floors": 2,
+   "beam": 1,
+   "wall": 1,
+   "live": "ig"
+  },
+  {
+   "id": 259,
+   "user": "mr_shotgun84",
+   "comm": "ww",
+   "x": -101.0,
+   "z": 79.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 3,
+   "floors": 1,
+   "beam": 0,
+   "wall": 2,
+   "live": "ig"
   }
  ],
  "sectors": {
@@ -4499,9 +4611,9 @@
   "ww": 12.5
  },
  "meta": {
-  "houses": 251,
+  "houses": 259,
   "goal": 500,
-  "wall": 125.67,
+  "wall": 133.23,
   "next_ep": 5,
   "wish_cutoff": "2026-11-30T21:00:00+0000"
  }
