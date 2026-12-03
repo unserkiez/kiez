@@ -4686,6 +4686,27 @@
     "never": false,
     "at": "2026-12-03T13:01:53+0000"
    }
+  },
+  {
+   "id": 265,
+   "user": "marlin_helth",
+   "comm": "ww",
+   "x": -112.0,
+   "z": 75.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 3,
+   "floors": 2,
+   "beam": 2,
+   "wall": 1,
+   "live": "ig",
+   "wish": {
+    "text": "Birkenau Eine will bitte und ein Porsche GT3 RS und ein Por…",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-03T15:11:33+0000"
+   }
   }
  ],
  "sectors": {
@@ -4713,9 +4734,9 @@
   "ww": 12.5
  },
  "meta": {
-  "houses": 264,
+  "houses": 265,
   "goal": 500,
-  "wall": 138.81,
+  "wall": 139.79,
   "next_ep": 5,
   "wish_cutoff": "2026-11-30T21:00:00+0000"
  }
