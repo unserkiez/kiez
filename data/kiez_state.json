@@ -501,11 +501,11 @@
    "beam": 0,
    "wall": 0,
    "wish": {
-    "text": "Hätte gern für mein Bosnien haus ein fico zastava 750",
+    "text": "Wo ist mein bosnischer supermarkt",
     "cost": 3,
     "label": "Großer Wunsch",
     "never": false,
-    "at": "2026-11-30T18:59:49+0000"
+    "at": "2026-12-03T13:30:39+0000"
    }
   },
   {
@@ -1616,7 +1616,7 @@
     "never": false,
     "at": "2026-11-30T16:58:19+0000"
    },
-   "stones": 1
+   "stones": 2
   },
   {
    "id": 92,
@@ -4647,6 +4647,45 @@
     "never": false,
     "at": "2026-12-03T10:04:41+0000"
    }
+  },
+  {
+   "id": 263,
+   "user": "christophgelbenegger",
+   "comm": "at",
+   "x": 64.0,
+   "z": -31.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 3,
+   "floors": 2,
+   "beam": 0,
+   "wall": 1,
+   "live": "ig",
+   "asked": [
+    "lorenz.wieser28"
+   ],
+   "invited_by": "lorenz.wieser28"
+  },
+  {
+   "id": 264,
+   "user": "feuerwehrwiggal",
+   "comm": "ww",
+   "x": -108.0,
+   "z": 79.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 2,
+   "floors": 1,
+   "beam": 0,
+   "wall": 1,
+   "live": "ig",
+   "wish": {
+    "text": "Wo ist den meine Feuerwehr kann ich bitte Feuerwehr Chef se…",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-03T13:01:53+0000"
+   }
   }
  ],
  "sectors": {
@@ -4674,9 +4713,9 @@
   "ww": 12.5
  },
  "meta": {
-  "houses": 262,
+  "houses": 264,
   "goal": 500,
-  "wall": 136.49,
+  "wall": 138.81,
   "next_ep": 5,
   "wish_cutoff": "2026-11-30T21:00:00+0000"
  }
