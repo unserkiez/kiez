@@ -1429,14 +1429,15 @@
    "wall": 0,
    "live": "yt",
    "wish": {
-    "text": "Also ich hab auf der Webseite das mit den Bausteinen gekäst…",
-    "cost": 1,
-    "label": "Kleiner Wunsch",
+    "text": "Neu folge dir auch und möchte das der confetti Shop eröffne…",
+    "cost": 3,
+    "label": "Großer Wunsch",
     "never": false,
-    "at": "2026-12-04T13:20:37Z"
+    "at": "2026-12-04T14:18:05Z"
    },
    "asked": [
-    "kaybochert9330"
+    "kaybochert9330",
+    "online"
    ],
    "invited_by": "kaybochert9330"
   },
