@@ -1413,7 +1413,7 @@
     "never": false,
     "at": "2026-11-30T16:25:10Z"
    },
-   "stones": 1
+   "stones": 2
   },
   {
    "id": 81,
@@ -4719,6 +4719,32 @@
     "never": false,
     "at": "2026-12-03T15:11:33+0000"
    }
+  },
+  {
+   "id": 266,
+   "user": "heidi10856",
+   "comm": "ww",
+   "x": -119.0,
+   "z": 64.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 0,
+   "floors": 1,
+   "beam": 1,
+   "wall": 2,
+   "live": "yt",
+   "wish": {
+    "text": "Neu folge dir auch und möchte das der confetti Shop eröffne…",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-04T14:18:05Z"
+   },
+   "asked": [
+    "kaybochert9330",
+    "online"
+   ],
+   "invited_by": "kaybochert9330"
   }
  ],
  "sectors": {
@@ -4746,9 +4772,9 @@
   "ww": 12.5
  },
  "meta": {
-  "houses": 265,
+  "houses": 266,
   "goal": 500,
-  "wall": 139.79,
+  "wall": 140.12,
   "next_ep": 5,
   "wish_cutoff": "2026-11-30T21:00:00+0000"
  }
