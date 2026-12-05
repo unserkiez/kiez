@@ -4760,6 +4760,20 @@
    "beam": 2,
    "wall": 2,
    "live": "ig"
+  },
+  {
+   "id": 268,
+   "user": "younggunfelix.777",
+   "comm": "at",
+   "x": 64.0,
+   "z": -35.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 0,
+   "floors": 1,
+   "beam": 0,
+   "wall": 1,
+   "live": "ig"
   }
  ],
  "sectors": {
@@ -4787,7 +4801,7 @@
   "ww": 12.5
  },
  "meta": {
-  "houses": 267,
+  "houses": 268,
   "goal": 500,
   "wall": 142.06,
   "next_ep": 5,
