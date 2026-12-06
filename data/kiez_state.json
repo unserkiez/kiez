@@ -4774,6 +4774,20 @@
    "beam": 0,
    "wall": 1,
    "live": "ig"
+  },
+  {
+   "id": 269,
+   "user": "aylinakbulut14",
+   "comm": "ww",
+   "x": -119.0,
+   "z": 68.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 1,
+   "floors": 1,
+   "beam": 0,
+   "wall": 1,
+   "live": "ig"
   }
  ],
  "sectors": {
@@ -4801,7 +4815,7 @@
   "ww": 12.5
  },
  "meta": {
-  "houses": 268,
+  "houses": 269,
   "goal": 500,
   "wall": 142.06,
   "next_ep": 5,
