@@ -4842,6 +4842,27 @@
    "beam": 1,
    "wall": 0,
    "live": "ig"
+  },
+  {
+   "id": 273,
+   "user": "gst.mexi",
+   "comm": "at",
+   "x": 46.0,
+   "z": -57.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 0,
+   "floors": 1,
+   "beam": 2,
+   "wall": 1,
+   "live": "ig",
+   "wish": {
+    "text": "Villa mit pool und dein motocross model kayo tt 140 danke",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-07T15:00:27+0000"
+   }
   }
  ],
  "sectors": {
@@ -4869,7 +4890,7 @@
   "ww": 12.5
  },
  "meta": {
-  "houses": 272,
+  "houses": 273,
   "goal": 500,
   "wall": 143.06,
   "next_ep": 5,
