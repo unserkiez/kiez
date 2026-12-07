@@ -4828,6 +4828,20 @@
     "potat_o2780"
    ],
    "invited_by": "potat_o2780"
+  },
+  {
+   "id": 272,
+   "user": "st1332025_frbg_",
+   "comm": "de",
+   "x": -119.0,
+   "z": -24.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 2,
+   "floors": 1,
+   "beam": 1,
+   "wall": 0,
+   "live": "ig"
   }
  ],
  "sectors": {
@@ -4855,7 +4869,7 @@
   "ww": 12.5
  },
  "meta": {
-  "houses": 271,
+  "houses": 272,
   "goal": 500,
   "wall": 143.06,
   "next_ep": 5,
