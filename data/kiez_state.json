@@ -4884,6 +4884,27 @@
     "never": false,
     "at": "2026-12-09T05:13:35+0000"
    }
+  },
+  {
+   "id": 275,
+   "user": "mike16519",
+   "comm": "de",
+   "x": -119.0,
+   "z": -31.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 1,
+   "floors": 1,
+   "beam": 1,
+   "wall": 0,
+   "live": "ig",
+   "wish": {
+    "text": "Wünsche mir ein Traktor und eine Farm",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-11T14:16:19+0000"
+   }
   }
  ],
  "sectors": {
@@ -4911,7 +4932,7 @@
   "ww": 12.5
  },
  "meta": {
-  "houses": 274,
+  "houses": 275,
   "goal": 500,
   "wall": 143.65,
   "next_ep": 5,
