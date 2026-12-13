@@ -4917,6 +4917,20 @@
     "never": false,
     "at": "2026-12-11T14:16:19+0000"
    }
+  },
+  {
+   "id": 276,
+   "user": "din_jarin_jr",
+   "comm": "ww",
+   "x": -123.0,
+   "z": 68.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 2,
+   "floors": 2,
+   "beam": 2,
+   "wall": 1,
+   "live": "ig"
   }
  ],
  "sectors": {
@@ -4944,9 +4958,9 @@
   "ww": 12.5
  },
  "meta": {
-  "houses": 275,
+  "houses": 276,
   "goal": 500,
-  "wall": 143.65,
+  "wall": 145.55,
   "next_ep": 5,
   "wish_cutoff": "2026-11-30T21:00:00+0000"
  }
