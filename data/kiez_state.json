@@ -4667,7 +4667,8 @@
     "label": "Mega-Wunsch",
     "never": false,
     "at": "2026-12-12T22:43:25+0000"
-   }
+   },
+   "stones": 1
   },
   {
    "id": 263,
@@ -4727,7 +4728,11 @@
     "label": "Großer Wunsch",
     "never": false,
     "at": "2026-12-03T15:11:33+0000"
-   }
+   },
+   "asked": [
+    "s1na_b1ttner"
+   ],
+   "invited_by": "s1na_b1ttner"
   },
   {
    "id": 266,
