@@ -4492,7 +4492,14 @@
    "floors": 2,
    "beam": 0,
    "wall": 0,
-   "live": "ig"
+   "live": "ig",
+   "wish": {
+    "text": "Habe ja wegen meiner phantom also nach drei f4s phantom und…",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-13T05:41:41+0000"
+   }
   },
   {
    "id": 252,
