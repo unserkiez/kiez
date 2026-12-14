@@ -117,7 +117,14 @@
      "de": "Wo ist Iran?",
      "card": "Iran ist hier, Bita!"
     }
-   ]
+   ],
+   "wish": {
+    "text": "Wo bin ich und mein Pferd stalt",
+    "cost": 1,
+    "label": "Kleiner Wunsch",
+    "never": false,
+    "at": "2026-12-14T16:02:31+0000"
+   }
   },
   {
    "id": 7,
@@ -2115,11 +2122,11 @@
    "wall": 1,
    "live": "ig",
    "wish": {
-    "text": "Mit feuerwehr bitte",
+    "text": "Feuerwehr mitglied bitte habe als Haus schon nach Feuerwehr…",
     "cost": 5,
     "label": "Mega-Wunsch",
     "never": false,
-    "at": "2026-11-30T21:05:02+0000"
+    "at": "2026-12-14T16:28:21+0000"
    }
   },
   {
@@ -5043,6 +5050,20 @@
     "never": false,
     "at": "2026-12-14T14:33:46+0000"
    }
+  },
+  {
+   "id": 283,
+   "user": "blaulichtspotting_ludwigshafen",
+   "comm": "de",
+   "x": -123.0,
+   "z": -9.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 1,
+   "floors": 2,
+   "beam": 2,
+   "wall": 1,
+   "live": "ig"
   }
  ],
  "sectors": {
@@ -5070,7 +5091,7 @@
   "ww": 12.5
  },
  "meta": {
-  "houses": 282,
+  "houses": 283,
   "goal": 500,
   "wall": 149.9,
   "next_ep": 5,
