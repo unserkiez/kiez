@@ -2555,7 +2555,14 @@
    "floors": 1,
    "beam": 1,
    "wall": 2,
-   "live": "ig"
+   "live": "ig",
+   "wish": {
+    "text": "Will unbedingt in dir Feuerwehr vielleicht kann ich ja auch…",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-14T05:08:56+0000"
+   }
   },
   {
    "id": 140,
