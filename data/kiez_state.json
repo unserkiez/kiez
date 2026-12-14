@@ -4994,6 +4994,20 @@
     "never": false,
     "at": "2026-12-14T08:47:00+0000"
    }
+  },
+  {
+   "id": 280,
+   "user": "the_daily_dude504",
+   "comm": "ww",
+   "x": -123.0,
+   "z": 75.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 1,
+   "floors": 2,
+   "beam": 0,
+   "wall": 1,
+   "live": "ig"
   }
  ],
  "sectors": {
@@ -5021,9 +5035,9 @@
   "ww": 12.5
  },
  "meta": {
-  "houses": 279,
+  "houses": 280,
   "goal": 500,
-  "wall": 147.84,
+  "wall": 149.06,
   "next_ep": 5,
   "wish_cutoff": "2026-11-30T21:00:00+0000"
  }
