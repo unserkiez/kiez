@@ -5022,6 +5022,27 @@
    "beam": 0,
    "wall": 2,
    "live": "ig"
+  },
+  {
+   "id": 282,
+   "user": "joshuaprvt91781",
+   "comm": "de",
+   "x": -123.0,
+   "z": -2.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 1,
+   "floors": 2,
+   "beam": 1,
+   "wall": 1,
+   "live": "ig",
+   "wish": {
+    "text": "Hey Joshua aus Deutschland und ich hätte gerne nen bmw e 30…",
+    "cost": 3,
+    "label": "Großer Wunsch",
+    "never": false,
+    "at": "2026-12-14T14:33:46+0000"
+   }
   }
  ],
  "sectors": {
@@ -5049,7 +5070,7 @@
   "ww": 12.5
  },
  "meta": {
-  "houses": 281,
+  "houses": 282,
   "goal": 500,
   "wall": 149.9,
   "next_ep": 5,
