@@ -5078,6 +5078,20 @@
    "beam": 2,
    "wall": 1,
    "live": "ig"
+  },
+  {
+   "id": 285,
+   "user": "dor_erz_leon",
+   "comm": "ww",
+   "x": -130.0,
+   "z": 68.0,
+   "face": 0,
+   "ep": 5,
+   "roof": 3,
+   "floors": 1,
+   "beam": 1,
+   "wall": 0,
+   "live": "ig"
   }
  ],
  "sectors": {
@@ -5105,9 +5119,9 @@
   "ww": 12.5
  },
  "meta": {
-  "houses": 284,
+  "houses": 285,
   "goal": 500,
-  "wall": 151.18,
+  "wall": 151.71,
   "next_ep": 5,
   "wish_cutoff": "2026-11-30T21:00:00+0000"
  }
