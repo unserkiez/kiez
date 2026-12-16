@@ -5092,6 +5092,20 @@
    "beam": 1,
    "wall": 0,
    "live": "ig"
+  },
+  {
+   "id": 286,
+   "user": "bat.2009566",
+   "comm": "de",
+   "x": -123.0,
+   "z": -13.0,
+   "face": 3.141592653589793,
+   "ep": 5,
+   "roof": 3,
+   "floors": 2,
+   "beam": 1,
+   "wall": 2,
+   "live": "ig"
   }
  ],
  "sectors": {
@@ -5119,7 +5133,7 @@
   "ww": 12.5
  },
  "meta": {
-  "houses": 285,
+  "houses": 286,
   "goal": 500,
   "wall": 151.71,
   "next_ep": 5,
