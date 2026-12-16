@@ -5077,7 +5077,14 @@
    "floors": 2,
    "beam": 2,
    "wall": 1,
-   "live": "ig"
+   "live": "ig",
+   "wish": {
+    "text": "Bitte Feuerwehr chef",
+    "cost": 5,
+    "label": "Mega-Wunsch",
+    "never": false,
+    "at": "2026-12-16T07:42:57+0000"
+   }
   },
   {
    "id": 285,
